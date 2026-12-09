@@ -29,7 +29,7 @@
 
 **Fase 2 — MVP independiente**
 - [x] T2.1 Andamiaje en `graciela/`. Frontmatter y los siete recursos enlazados verificados. Las recetas operativas corresponden a T2.2.
-- [ ] T2.2 Workflows Markdown, Word y PDF con los tres perfiles
+- [x] T2.2 Workflows Markdown, Word y PDF con los tres perfiles. Muestra mínima verificada en Windows con Pandoc, Edge y Word.
 - [ ] T2.3 Piloto con modelo de referencia y colección de ecuaciones representativas
 - [ ] T2.4 QA y trazabilidad sobre el piloto; cierre contra definición de éxito del MVP
 
@@ -124,7 +124,7 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 
 - **Fase 0:** base documental verificada en `main` y trazabilidad conciliada con el historial local.
 - **Fase 1:** T1.1 verificada en `0a37726`. T1.2 completada con aprobación registrada en el Diseño Técnico v0.2.
-- **Fase 2:** T2.1 verificada. Siguiente tarea T2.2. Los resultados de exportación e invocación se registran a partir del piloto.
+- **Fase 2:** T2.1 verificada en `4699661`. T2.2 verificada con una muestra mínima de Markdown y dos ecuaciones nativas en Word, con su PDF inspeccionado. Siguiente tarea T2.3, piloto completo.
 - **Fases 3–4:** pendientes.
 - **Publicación:** avances en commits locales de `main`.
 
