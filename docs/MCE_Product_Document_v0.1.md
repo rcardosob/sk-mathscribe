@@ -13,6 +13,8 @@
 
 > **Terminología FME/Sotero.** Formal Mathematical Engineering (FME) es la disciplina de formalización y verificación matemática. **Sotero** es el nombre de la Agent Skill documentada del proyecto que aplica FME mediante Lean. En este documento, «FME» se refiere a la disciplina o a ese ámbito de trabajo; cuando se hable de la Skill, se usará «Sotero» o «la Skill Sotero». No son productos distintos ni debe interpretarse FME como el nombre de otra Skill.
 
+> **Nombre formal y nombre invocable de MCE.** Mathematical Communication Engineering (MCE) es el nombre formal del proyecto y de la disciplina. **Graciela** es el nickname de su Agent Skill y la referencia corta para invocarla. Si el usuario pide «busca la skill Graciela» o «usa a Graciela», se refiere a esta Skill. El agente también debe considerarla ante solicitudes de redactar, adaptar, componer, exportar o revisar contenido matemático, aunque no se mencione su nombre. «Graciela» no reemplaza el nombre formal MCE.
+
 ---
 
 ## 1. Visión del producto
@@ -218,7 +220,7 @@ La falta de un motor de PDF, por ejemplo, no debería impedir elaborar un Markdo
 Estructura candidata, pendiente de revisión con `skill-creator` y Codex CLI:
 
 ```text
-mathematical-communication-engineering/
+graciela/
 ├── SKILL.md
 ├── references/
 │   ├── editorial-profiles.md
@@ -231,7 +233,7 @@ mathematical-communication-engineering/
     └── quality-checklist.md
 ```
 
-`SKILL.md` definirá activación, responsabilidades, selección de perfil, flujo operativo y condiciones de cierre. Las referencias contendrán criterios especializados y alternativas de exportación por plataforma. Las plantillas serán opcionales cuando el proyecto cuente con formatos propios.
+`graciela/SKILL.md` definirá activación, responsabilidades, selección de perfil, flujo operativo y condiciones de cierre. Su nombre corto invocable será Graciela; la descripción indicará las tareas que deben activarla aun cuando el usuario no mencione el nickname. Las referencias contendrán criterios especializados y alternativas de exportación por plataforma. Las plantillas serán opcionales cuando el proyecto cuente con formatos propios.
 
 La primera versión priorizará instrucciones y herramientas existentes. Los scripts auxiliares, validadores ejecutables y automatizaciones se incorporarán cuando los pilotos demuestren su necesidad. Las fuentes, documentos y resultados permanecerán en cada proyecto, no dentro de la instalación global de MCE.
 
@@ -335,7 +337,7 @@ Las alternativas de terceros deberán revisarse antes de reutilizar sus instrucc
 
 ## 16. Instrucción de arranque para el proyecto futuro
 
-> Quiero desarrollar una Agent Skill reutilizable para Codex CLI denominada Mathematical Communication Engineering (MCE). Lee íntegramente `MCE_Product_Document_v0.1.md` como especificación inicial del producto. MCE será independiente de la Skill Sotero, que aplica Formal Mathematical Engineering (FME), aunque deberá contemplar su futura interoperabilidad. Los tres perfiles editoriales —Scientific, Technical y Executive— son un requisito central. Analiza las herramientas y Skills existentes, las capacidades del entorno y las alternativas para preservar ecuaciones nativas, editables y tipográficamente correctas. Propón una arquitectura mínima, un preflight multiplataforma, un flujo de composición y exportación, y un plan de pruebas con criterios de aceptación observables. Distingue las decisiones aprobadas de las decisiones técnicas pendientes. Estamos en fase de diseño: no desarrolles código, instales dependencias ni modifiques Sotero hasta que apruebe la propuesta.
+> Quiero desarrollar la Agent Skill reutilizable para Codex CLI cuyo nombre formal de proyecto es Mathematical Communication Engineering (MCE) y cuyo nickname invocable será Graciela (`name: graciela`). Lee íntegramente `MCE_Product_Document_v0.1.md` como especificación inicial del producto. Cuando un usuario diga «busca la skill Graciela» o «usa a Graciela», debe identificarse esta Skill; también debe activarse por solicitudes de redacción, adaptación, composición, exportación o revisión matemática descritas en su metadata. MCE será independiente de la Skill Sotero, que aplica Formal Mathematical Engineering (FME), aunque deberá contemplar su futura interoperabilidad. Los tres perfiles editoriales —Scientific, Technical y Executive— son un requisito central. Analiza las herramientas y Skills existentes, las capacidades del entorno y las alternativas para preservar ecuaciones nativas, editables y tipográficamente correctas. Propón una arquitectura mínima, un preflight multiplataforma, un flujo de composición y exportación, y un plan de pruebas con criterios de aceptación observables. Distingue las decisiones aprobadas de las decisiones técnicas pendientes. Estamos en fase de diseño: no desarrolles código, instales dependencias ni modifiques Sotero hasta que apruebe la propuesta.
 
 ---
 

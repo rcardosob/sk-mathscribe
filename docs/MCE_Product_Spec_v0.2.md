@@ -14,7 +14,9 @@
 
 > **Terminología FME/Sotero.** Formal Mathematical Engineering (FME) es la disciplina de formalización y verificación matemática. **Sotero** es la Agent Skill documentada que aplica FME mediante Lean. «FME» nombra la disciplina o el ámbito; «Sotero» nombra la Skill. MCE es independiente de Sotero y contempla interoperar con los modelos y evidencias que produzca.
 
-> **Regla de lectura.** Si hay contradicción entre este Spec y `MCE_Product_Document_v0.1.md`, manda la v0.1 hasta que la v0.2 se apruebe. Cada afirmación de este Spec cita la sección de la v0.1 de la que deriva. Las decisiones aprobadas, propuestas y pendientes se separan explícitamente en la §8.
+> **Nombre formal y nickname.** MCE (Mathematical Communication Engineering) es el nombre formal del proyecto. **Graciela** es el nickname invocable de su Agent Skill (`name: graciela`). «Busca la skill Graciela» y «usa a Graciela» son invocaciones explícitas; las solicitudes de redacción, adaptación, composición, exportación y revisión matemática también deben activar la Skill aunque no nombren a Graciela.
+
+> **Regla de lectura.** Si hay contradicción entre este Spec y `MCE_Product_Document_v0.1.md`, manda la v0.1 hasta que la v0.2 se apruebe. La §12 vincula el alcance de este Spec con las secciones del documento base. La §8 distingue las decisiones aprobadas, propuestas y pendientes.
 
 ---
 
@@ -178,7 +180,7 @@ Este Spec no decide la implementación. El documento siguiente (`MCE_Technical_D
 
 - Arquitectura concreta de la Skill siguiendo el estándar de Codex (frontmatter `name` + `description`, progressive disclosure, referencias de un nivel).
 - Preflight ejecutable por plataforma y estados operativo-degradado.
-- Matriz de compatibilidad probada por formato, motor y SO.
+- Inventario de herramientas por SO en la Fase 1 y matriz con evidencia por formato, motor y SO a partir del piloto.
 - Workflows de composición y exportación por formato, con fallback declarado.
 - QA: inspección semántica por formato y checklist de cierre.
 
@@ -187,6 +189,7 @@ Este Spec no decide la implementación. El documento siguiente (`MCE_Technical_D
 | Afirmación de este Spec | Origen en la v0.1 |
 |---|---|
 | Principio rector y distinción FME/MCE | §1 |
+| Graciela como nombre invocable y selección por intención | Apartado inicial «Nombre formal y nombre invocable de MCE» y §§10, 16 |
 | Problemas y oportunidad | §2 |
 | No-alcance | §3.2 |
 | Usuarios y casos de uso | §4 |

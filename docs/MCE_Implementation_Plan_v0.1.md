@@ -6,23 +6,25 @@
 | Producto | Mathematical Communication Engineering (MCE) |
 | Documentos base | `MCE_Product_Document_v0.1.md`, `MCE_Product_Spec_v0.2.md`, `MCE_Technical_Design_v0.1.md` |
 | Modo de trabajo | Directo (sin subagentes) |
-| Estado | Plan de ejecución aprobado en concepto; fases pendientes de aprobación de diseño |
+| Estado | En ejecución en `main`. La Fase 2 requiere la aprobación T1.2. |
 | Regla canónica | Este documento es la única checklist viva de MCE. Las copias en worktrees u otras ramas no son fuente de verdad. |
 
 > **Terminología FME/Sotero.** Formal Mathematical Engineering (FME) es la disciplina de formalización y verificación matemática; **Sotero** es la Skill documentada que la aplica mediante Lean. La integración futura de MCE es con Sotero y los artefactos que produzca. Usa «FME» para la disciplina y «Sotero» para la Skill.
+
+> **Nombre formal y nickname.** MCE (Mathematical Communication Engineering) es el nombre formal del proyecto. **Graciela** es el nickname invocable de la Skill (`name: graciela`). Las peticiones «busca la skill Graciela» y «usa a Graciela» son invocaciones directas; la descripción de la Skill debe permitir su selección automática por solicitudes compatibles aunque no se diga el nickname.
 
 ---
 
 ## 0. Checklist vivo
 
-**Fase 0 — Base documental (esta entrega)**
-- [x] T0.1 Refinar Product Spec (`MCE_Product_Spec_v0.2.md`) — verificado, commit `529d3c5`
-- [x] T0.2 Diseño técnico (`MCE_Technical_Design_v0.1.md`) — verificado, commit `0f1c431`
-- [x] T0.3 Plan canónico (este documento) — verificado, commit `ca63a10`
-- [x] T0.4 Verificación cruzada final y commit de cierre — verificado, commit pendiente de este cierre
+**Fase 0 — Base documental**
+- [x] T0.1 Product Spec (`MCE_Product_Spec_v0.2.md`) — documento base en `e0ce91a`.
+- [x] T0.2 Diseño técnico (`MCE_Technical_Design_v0.1.md`) — documento base en `e0ce91a`.
+- [x] T0.3 Plan canónico (este documento) — documento base en `e0ce91a`.
+- [x] T0.4 Verificación cruzada de los cuatro documentos, conciliación con el historial local y registro del nombre Graciela en el commit que cierra la fase.
 
 **Fase 1 — Diseño técnico y aprobación**
-- [ ] T1.1 Inventario de herramientas y versiones por SO (matriz §4.3 del Diseño Técnico)
+- [ ] T1.1 Inventario de herramientas y versiones por SO (§4.3 del Diseño Técnico)
 - [ ] T1.2 Aprobación formal del diseño (estructura, frontmatter, criterio de cierre §10)
 
 **Fase 2 — MVP independiente**
@@ -63,15 +65,15 @@ Toda tarea se considera cerrada solo si cumple **todos** estos criterios:
 
 ### Fase 0 — Base documental
 
-- [ ] Los tres documentos leen sin contradicción entre sí.
-- [ ] Cada afirmación del Spec tiene origen citado en la v0.1 (§12 del Spec).
-- [ ] La matriz de compatibilidad del Diseño Técnico existe como plantilla distinguible (no como dato inventado).
-- [ ] Los commits de Fase 0 son locales y secuenciales (T0.1 → T0.2 → T0.3 → T0.4).
+- [x] Los cuatro documentos coinciden en el nombre de la Skill, el alcance del MVP y el orden de aprobación y piloto.
+- [x] El mapa de trazabilidad del Spec (§12) referencia las secciones de origen de la v0.1.
+- [x] La matriz de exportaciones del Diseño Técnico distingue compatibilidad pendiente de resultados observados.
+- [x] La trazabilidad de la Fase 0 refleja el historial de `main`. El commit `e0ce91a` incorporó juntos los documentos de T0.1–T0.3. T0.4 registra su revisión en un commit posterior.
 
 ### Fase 1 — Diseño técnico
 
-- [ ] Inventario realizado en las tres SO objetivo (o ausencias justificadas).
-- [ ] Cada celda vacía de la matriz §4.3 significa “no probado”, no “no disponible”.
+- [ ] Inventario de herramientas realizado por SO con versiones observadas y ausencias de acceso justificadas.
+- [ ] La disponibilidad de herramientas y la evidencia de exportación figuran por separado en §4.3. El piloto de la Fase 2 registra la evidencia de los formatos del MVP.
 - [ ] El usuario aprueba estructura, frontmatter y criterio de cierre antes de la Fase 2.
 
 ### Fase 2 — MVP
@@ -79,12 +81,13 @@ Toda tarea se considera cerrada solo si cumple **todos** estos criterios:
 Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOCX y PDF con perfiles Scientific, Technical y Executive claramente diferenciados, sin perder condiciones matemáticas relevantes y con evidencia de renderizado correcto en los destinos probados. Las ecuaciones DOCX son nativas y editables cuando se exige.
 
 - [ ] Piloto con un modelo de referencia y colección representativa: inline, fracciones, exponentes, sumatorias, integrales, matrices y multilínea.
+- [ ] Codex encuentra Graciela mediante `$graciela`, una petición en español que la mencione por nombre y una petición editorial compatible sin mencionarla. Una solicitud dedicada a formalizar o demostrar en Lean queda fuera de su ámbito.
 - [ ] Los tres perfiles conservan el significado y presentan adaptación perceptible por audiencia.
 - [ ] DOCX: ecuaciones nativas; excepciones identificadas con motivo.
 - [ ] Markdown: sin delimitadores LaTeX sin procesar en el visor objetivo.
 - [ ] PDF: paginación, legibilidad, fuentes, recortes y numeración verificados.
 - [ ] Referencias cruzadas sin referencias rotas ni etiquetas duplicadas.
-- [ ] Sotero (FME): estados de verificación preservados; sin certificación inexistente atribuida.
+- [ ] Si el material de origen indica estados de verificación formal, la publicación los conserva. El intercambio con Sotero se prueba en la Fase 4.
 - [ ] Degradado: si falta una dependencia, lo inviable se declara y no se certifica.
 - [ ] Reproducibilidad: fuentes, herramientas y decisiones registradas.
 
@@ -119,9 +122,8 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 
 ## 6. Estado actual
 
-- **Completado y verificado:** T0.1 (commit `529d3c5`), T0.2 (commit `0f1c431`), T0.3 (commit `ca63a10`), T0.4 (verificación cruzada: 4 documentos en `docs/`, referencias alineadas, checklist al día).
-- **En curso:** commit de cierre de T0.4 (actualización de esta sección).
-- **Bloqueado hasta aprobación del usuario:** T1.2 (sin él no se inicia la Fase 2).
+- **Fase 0:** base documental verificada en `main` y trazabilidad conciliada con el historial local.
+- **Siguiente tarea:** T1.1, inventario por plataforma. T1.2 requiere aprobación formal del diseño.
 
 ---
 

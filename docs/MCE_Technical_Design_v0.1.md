@@ -11,7 +11,9 @@
 
 > **Terminología FME/Sotero.** FME (Formal Mathematical Engineering) es la disciplina. Sotero es la Agent Skill documentada que la aplica mediante Lean. En este diseño, «FME» identifica la disciplina y «Sotero» la Skill; la interoperabilidad futura de MCE es con Sotero y sus artefactos. No se debe referir a FME como si fuera otra Skill.
 
-> **Regla de lectura.** Este diseño no reabre decisiones aprobadas (§8.1 del Spec). Solo resuelve decisiones propuestas y pendientes (§§8.2-8.3 del Spec) de forma revisable. Nada de lo aquí descrito se considera probado hasta el piloto (§3 del Spec).
+> **Nombre formal e invocación.** Mathematical Communication Engineering (MCE) es el nombre formal del proyecto; **Graciela** es el nickname de la Skill (`name: graciela`) y la referencia que el usuario puede invocar. «Busca la skill Graciela» o «usa a Graciela» apuntan a esta Skill. La descripción del frontmatter debe permitir que el modelo la descubra también por intención, ante solicitudes de redactar, adaptar, componer, exportar o revisar contenido matemático, sin depender de que el usuario conozca MCE o Graciela.
+
+> **Regla de lectura.** El diseño desarrolla las propuestas y pendientes de las §§8.2–8.3 del Spec. T1.1 registra las herramientas observadas. T1.2 aprueba el diseño antes del MVP. Las pruebas de exportación y renderizado del piloto aportan evidencia de compatibilidad (§§6 y 10 del Spec).
 
 ---
 
@@ -43,7 +45,7 @@ Convertir la especificación de producto en una **Agent Skill** para Codex CLI q
 ### 3.1 Estructura de carpetas (mínima, instruction-first)
 
 ```text
-mathematical-communication-engineering/
+graciela/
 ├── SKILL.md
 ├── agents/
 │   └── openai.yaml            # solo si aporta UI/invocación; opcional por defecto
@@ -72,16 +74,16 @@ La estructura candidata de la v0.1 §10 se conserva sin cambios de nivel; lo que
 
 ```yaml
 ---
-name: mathematical-communication-engineering
-description: Compose and export mathematical content with correct LaTeX, native editable equations, and editorial quality for Scientific, Technical, or Executive audiences in Markdown, Word, or PDF. Use when documenting models, equations, proofs, or quantitative methods for publication or decision-making.
+name: graciela
+description: Draft, adapt, compose, review, and export mathematical or quantitative content for scientific, technical, or executive audiences. Use when preserving mathematical meaning and notation, preparing editable equations, adapting a model for an audience, or checking formulas and references in Markdown, Word, or PDF. Also use when the user asks for the Graciela skill by name.
 ---
 ```
 
 Reglas:
 
-- `name` en kebab-case y coincidente con el nombre de la carpeta.
+- `name` es el nickname corto e invocable `graciela`, coincidente con el nombre de la carpeta; MCE permanece como nombre formal del producto.
 - `description` dice **cuándo** usarla y **cuándo no** (fronteras mínimas): no usarla para sustituir un sistema de demostración formal, cálculo simbólico o diseño gráfico.
-- La descripción encabeza las palabras de activación (mathematical, equations, publication, Markdown, Word, PDF) porque Codex puede truncarla en la lista inicial.
+- La descripción usa verbos y resultados reconocibles por el usuario, no solo el nombre formal del producto. Así el modelo puede considerarla por intención aunque no se mencione «Graciela»; la invocación explícita por nickname también debe estar cubierta.
 - No incluir campos opcionales (`license`, `compatibility`, `metadata`) salvo necesidad probada. Si se añaden, documentar su motivo en la PR del cambio.
 
 ### 3.3 Contenido de `SKILL.md` (cuerpo)
@@ -153,7 +155,9 @@ Siempre que el entorno lo permita, el preflight ejecuta una prueba mínima de ge
 
 Ejemplo de degradación válida: sin motor PDF, MCE puede entregar un Markdown correcto y un DOCX si su flujo independiente existe, declarando la paginación PDF como no verificada.
 
-### 4.3 Matriz de compatibilidad (plantilla a llenar en el piloto)
+### 4.3 Inventario y matriz de compatibilidad
+
+T1.1 registra por SO las herramientas disponibles, sus versiones y cualquier límite de acceso. El piloto de la Fase 2 aporta evidencia de exportación para Markdown, DOCX y PDF. La Fase 3 amplía esa evidencia a los demás formatos y plataformas accesibles.
 
 | SO | Markdown | DOCX | PDF | HTML | PPTX | Notas |
 |---|---|---|---|---|---|---|
@@ -217,11 +221,11 @@ Este registro satisface el requisito de trazabilidad del Spec sin imponer un esq
 
 | Decisión | Estado tras este diseño |
 |---|---|
-| Estructura `SKILL.md + references + assets`, sin `scripts/` en v1 | **Propuesta** a aprobar en el piloto |
+| Estructura `SKILL.md + references + assets`, sin `scripts/` en v1 | **Propuesta** para aprobación en T1.2 |
 | Frontmatter mínimo `name` + `description` | **Propuesta** |
 | Progressive disclosure con referencias de un nivel | **Propuesta** |
 | Distribución usuario/repo/admin de Codex | **Propuesta** |
-| Matriz de compatibilidad por herramienta, versión y SO | **Propuesta** (llena el piloto) |
+| Inventario y matriz de compatibilidad por herramienta, versión y SO | Inventario en T1.1. Evidencia de compatibilidad en el piloto y la ampliación. |
 | Motor exacto por formato y ruta OMML | **Pendiente de piloto** (R6) |
 | Formato del contrato de intercambio con Sotero | **Pendiente** hasta estabilizar la Skill |
 
@@ -239,9 +243,10 @@ Este registro satisface el requisito de trazabilidad del Spec sin imponer un esq
 
 1. La estructura coincide con el estándar vigente de Codex Skills sin campos inventados.
 2. Cada archivo tiene responsabilidad única y condición de lectura explícita.
-3. El preflight puede ejecutarse en Windows, macOS y Linux sin asumir capacidades no probadas.
+3. El diseño del preflight contempla Windows, macOS y Linux. El inventario identifica los entornos accesibles y la ejecución se verifica en las fases de piloto y ampliación según su alcance.
 4. La matriz §4.3 existe y distingue “no probado” de “no disponible”.
 5. La ruta MVP (Markdown, Word, PDF + tres perfiles) es verificable con la checklist §6.
+6. El piloto comprueba la invocación explícita con `$graciela` en Codex CLI, la mención en lenguaje natural («usa a Graciela») y la selección implícita por una petición editorial compatible. Una petición dedicada a formalizar o demostrar en Lean sirve como caso de control.
 
 ---
 
