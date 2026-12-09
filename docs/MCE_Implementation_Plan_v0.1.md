@@ -1,0 +1,129 @@
+# Mathematical Communication Engineering (MCE)
+## Implementation Plan · v0.1 — plan canónico
+
+| Campo | Definición |
+|---|---|
+| Producto | Mathematical Communication Engineering (MCE) |
+| Documentos base | `MCE_Product_Document_v0.1.md`, `MCE_Product_Spec_v0.2.md`, `MCE_Technical_Design_v0.1.md` |
+| Modo de trabajo | Directo (sin subagentes) |
+| Estado | Plan de ejecución aprobado en concepto; fases pendientes de aprobación de diseño |
+| Regla canónica | Este documento es la única checklist viva de MCE. Las copias en worktrees u otras ramas no son fuente de verdad. |
+
+> **Terminología FME/Sotero.** Formal Mathematical Engineering (FME) es la disciplina de formalización y verificación matemática; **Sotero** es la Skill documentada que la aplica mediante Lean. La integración futura de MCE es con Sotero y los artefactos que produzca. Usa «FME» para la disciplina y «Sotero» para la Skill.
+
+---
+
+## 0. Checklist vivo
+
+**Fase 0 — Base documental (esta entrega)**
+- [x] T0.1 Refinar Product Spec (`MCE_Product_Spec_v0.2.md`) — verificado, commit `529d3c5`
+- [x] T0.2 Diseño técnico (`MCE_Technical_Design_v0.1.md`) — verificado, commit `0f1c431`
+- [x] T0.3 Plan canónico (este documento) — verificado, commit `ca63a10`
+- [x] T0.4 Verificación cruzada final y commit de cierre — verificado, commit pendiente de este cierre
+
+**Fase 1 — Diseño técnico y aprobación**
+- [ ] T1.1 Inventario de herramientas y versiones por SO (matriz §4.3 del Diseño Técnico)
+- [ ] T1.2 Aprobación formal del diseño (estructura, frontmatter, criterio de cierre §10)
+
+**Fase 2 — MVP independiente**
+- [ ] T2.1 Andamiaje de la Skill (`SKILL.md` + `references/` + `assets/`, sin `scripts/`)
+- [ ] T2.2 Workflows Markdown, Word y PDF con los tres perfiles
+- [ ] T2.3 Piloto con modelo de referencia y colección de ecuaciones representativas
+- [ ] T2.4 QA y trazabilidad sobre el piloto; cierre contra definición de éxito del MVP
+
+**Fase 3 — Ampliación y portabilidad**
+- [ ] T3.1 HTML (MathJax/KaTeX) y PowerPoint (Office nativas)
+- [ ] T3.2 Pruebas en Windows, macOS y Linux; limitaciones documentadas
+
+**Fase 4 — Integración Sotero (FME) + MCE**
+- [ ] T4.1 Contrato de intercambio sobre un modelo realmente verificado en Lean
+- [ ] T4.2 Validación de que la publicación conserva propiedades, condiciones y estado de obligaciones
+
+Cada fase se cierra con: implementación → verificación enfocada y completa relevante → corrección de hallazgos → validación de cierre → commit local. No se inicia la siguiente fase mientras la actual tenga pruebas o hallazgos pendientes. **No se hace `push`**; esa decisión es exclusivamente del usuario.
+
+## 1. Orden de ejecución obligatorio
+
+1. **Fase 0 → Fase 1 → Fase 2 → Fase 3 → Fase 4.** No se salta fases ni se paraleliza lo que depende de aprobación previa.
+2. La integración con Sotero (Fase 4) espera a que la Skill Sotero esté estabilizada (§13 de la v0.1).
+3. Sin aprobación del diseño técnico no se escribe `SKILL.md` definitivo: se trabaja con stubs marcados como `pendiente de aprobación`.
+
+## 2. Definición de hecho por tarea
+
+Toda tarea se considera cerrada solo si cumple **todos** estos criterios:
+
+| Criterio | Cómo se verifica |
+|---|---|
+| C1. Implementación completa | El artefacto existe en el repo y coincide con su sección del Spec/Diseño. |
+| C2. Verificación ejecutada | Se leyó/ejecutó lo implementado; se revisaron estructura, enlaces y referencias cruzadas. |
+| C3. Hallazgos resueltos | Toda errata, inconsistencia o gap detectado se corrigió o se registró como pendiente explícito. |
+| C4. Trazabilidad registrada | El commit local cita qué documentos y secciones valida. |
+| C5. Sin regresión | Los documentos ya cerrados siguen coherentes entre sí (nombres, versiones, decisiones). |
+
+## 3. Verificación por fase
+
+### Fase 0 — Base documental
+
+- [ ] Los tres documentos leen sin contradicción entre sí.
+- [ ] Cada afirmación del Spec tiene origen citado en la v0.1 (§12 del Spec).
+- [ ] La matriz de compatibilidad del Diseño Técnico existe como plantilla distinguible (no como dato inventado).
+- [ ] Los commits de Fase 0 son locales y secuenciales (T0.1 → T0.2 → T0.3 → T0.4).
+
+### Fase 1 — Diseño técnico
+
+- [ ] Inventario realizado en las tres SO objetivo (o ausencias justificadas).
+- [ ] Cada celda vacía de la matriz §4.3 significa “no probado”, no “no disponible”.
+- [ ] El usuario aprueba estructura, frontmatter y criterio de cierre antes de la Fase 2.
+
+### Fase 2 — MVP
+
+Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOCX y PDF con perfiles Scientific, Technical y Executive claramente diferenciados, sin perder condiciones matemáticas relevantes y con evidencia de renderizado correcto en los destinos probados. Las ecuaciones DOCX son nativas y editables cuando se exige.
+
+- [ ] Piloto con un modelo de referencia y colección representativa: inline, fracciones, exponentes, sumatorias, integrales, matrices y multilínea.
+- [ ] Los tres perfiles conservan el significado y presentan adaptación perceptible por audiencia.
+- [ ] DOCX: ecuaciones nativas; excepciones identificadas con motivo.
+- [ ] Markdown: sin delimitadores LaTeX sin procesar en el visor objetivo.
+- [ ] PDF: paginación, legibilidad, fuentes, recortes y numeración verificados.
+- [ ] Referencias cruzadas sin referencias rotas ni etiquetas duplicadas.
+- [ ] Sotero (FME): estados de verificación preservados; sin certificación inexistente atribuida.
+- [ ] Degradado: si falta una dependencia, lo inviable se declara y no se certifica.
+- [ ] Reproducibilidad: fuentes, herramientas y decisiones registradas.
+
+### Fase 3 — Ampliación
+
+- [ ] HTML y PPTX con sus gates propios (accesibilidad, recursos locales, editabilidad real en la versión objetivo).
+- [ ] Matriz de compatibilidad §4.3 llena (o con ausencias justificadas) en cada SO.
+- [ ] Limitaciones documentadas por plataforma.
+
+### Fase 4 — Sotero (FME) + MCE
+
+- [ ] El contrato identifica modelo y versión, fórmulas/nomenclatura, supuestos/dominios, propiedades y obligaciones con estado, evidencia, limitaciones y restricciones editoriales.
+- [ ] La publicación conserva condiciones materiales y estado de obligaciones.
+- [ ] Ambas Skills siguen invocables de forma independiente.
+
+## 4. Riesgos de ejecución del plan
+
+| Riesgo | Mitigación |
+|---|---|
+| Empezar la Fase 2 sin aprobar el diseño | Gate en T1.2: aprobación formal documentada |
+| Declarar compatibilidad sin prueba | Matriz §4.3: vacía = no probado |
+| Integrar Sotero antes de su estabilización | Fase 4 al final; contrato primero sin esquema nuevo |
+| Divergencia de planes en worktrees/ramas | Este documento es canónico; worktree solo con consentimiento del usuario |
+| Scripts prematuros | `scripts/` solo cuando el piloto demuestre necesidad repetida |
+
+## 5. Cambios, versionado y publicación
+
+- Cada documento versiona por separado (Spec v0.2, Diseño v0.1, Plan v0.1). Un cambio de aprobación incrementa la versión del documento afectado sin reescribir los demás.
+- La checklist de la §0 se actualiza al cerrar cada tarea: marcada, con hash de commit cuando corresponda.
+- Los commits son locales. El `push` lo decide exclusivamente el usuario.
+- La configuración de entornos (`.env`, credenciales, datos locales) no entra en commits ni en artefactos de despliegue; este plan no despliega infraestructura.
+
+## 6. Estado actual
+
+- **Completado y verificado:** T0.1 (commit `529d3c5`), T0.2 (commit `0f1c431`), T0.3 (commit `ca63a10`), T0.4 (verificación cruzada: 4 documentos en `docs/`, referencias alineadas, checklist al día).
+- **En curso:** commit de cierre de T0.4 (actualización de esta sección).
+- **Bloqueado hasta aprobación del usuario:** T1.2 (sin él no se inicia la Fase 2).
+
+---
+
+**FME — Mathematical correctness.**
+**MCE — Mathematical communication.**
