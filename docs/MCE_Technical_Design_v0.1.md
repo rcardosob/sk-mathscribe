@@ -75,7 +75,7 @@ La estructura candidata de la v0.1 §10 se conserva sin cambios de nivel; lo que
 ```yaml
 ---
 name: graciela
-description: Draft, adapt, compose, review, and export mathematical or quantitative content for scientific, technical, or executive audiences. Use when preserving mathematical meaning and notation, preparing editable equations, adapting a model for an audience, or checking formulas and references in Markdown, Word, or PDF. Also use when the user asks for the Graciela skill by name.
+description: Draft, adapt, review, and export mathematical documents in Markdown, Word, or PDF for scientific, technical, or executive audiences. Use for mathematical notation, editable equations, and explanations of quantitative models, or when the user asks for Graciela. Formal verification in Lean belongs to Sotero.
 ---
 ```
 
@@ -159,13 +159,27 @@ Ejemplo de degradación válida: sin motor PDF, MCE puede entregar un Markdown c
 
 T1.1 registra por SO las herramientas disponibles, sus versiones y cualquier límite de acceso. El piloto de la Fase 2 aporta evidencia de exportación para Markdown, DOCX y PDF. La Fase 3 amplía esa evidencia a los demás formatos y plataformas accesibles.
 
+#### Inventario observado en T1.1 (2026-12-09)
+
+| Entorno | Codex y conversión | Visores y editores | Límite observado |
+|---|---|---|---|
+| Windows 26H2, compilación 26300, x64, PowerShell 7.6.11 | Codex CLI 0.174.0. Pandoc 2.12 anuncia los escritores `gfm`, `docx` y `latex`. | Word y PowerPoint 16.0.20625.20174, Edge 158.0.4370.61 y Chrome 158.0.8127.108. Versiones leídas de los ejecutables. | Los motores LuaLaTeX y XeLaTeX no aparecieron en `PATH` ni en las rutas habituales consultadas. LibreOffice tampoco apareció en las ubicaciones revisadas. |
+| Ubuntu 24.04.4 LTS, x86_64, WSL 2 | El comando `codex` apunta a la instalación de Windows y falla porque falta `@openai/codex-linux-x64`. Pandoc y los motores de PDF consultados no aparecieron en `PATH`. | LibreOffice, Firefox, Chromium y `pdfinfo` no aparecieron en `PATH`. | WSL permitió el inventario de Ubuntu. La ejecución de la Skill y la exportación en Linux quedan pendientes. |
+| macOS | Sin versiones observadas. | Sin versiones observadas. | El entorno de trabajo es Windows y no hay un entorno macOS accesible para el inventario. |
+
+El inventario se obtuvo con `Get-Command`, las versiones de archivo de los ejecutables de Windows, `codex --version`, `pandoc --version` y `pandoc --list-output-formats`. En WSL se consultaron `/etc/os-release`, `uname`, `command -v` y `codex --version`. «No detectado» describe el alcance de estas consultas.
+
+Windows ofrece el entorno inicial para el piloto. Para Markdown, se declara el visor antes de componer. Para DOCX, Pandoc es candidato a producir ecuaciones OMML y Word permite comprobar su editabilidad. Para PDF, el piloto puede evaluar la exportación desde un DOCX en Word si el motor LaTeX sigue sin estar disponible. Esa ruta requiere comprobar que el PDF deriva de la fuente editable y pasa la revisión visual. [Guía de matemáticas en GitHub](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions) y [manual de Pandoc](https://pandoc.org/MANUAL.html#extension-tex_math_dollars).
+
+#### Evidencia de exportación por formato
+
 | SO | Markdown | DOCX | PDF | HTML | PPTX | Notas |
 |---|---|---|---|---|---|---|
 | Windows | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
 | macOS | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
 | Linux | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
 
-Cada celda se llena con: herramienta, versión, comando/ruta y evidencia de renderizado (captura o salida de inspector). La celda vacía equivale a **no probado**, no a **no disponible**.
+Cada resultado aprobado incluye herramienta, versión, comando o ruta y evidencia de renderizado. «Pendiente» indica que aún falta la prueba de exportación y renderizado.
 
 ## 5. Workflows por formato
 

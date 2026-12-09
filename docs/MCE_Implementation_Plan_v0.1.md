@@ -24,7 +24,7 @@
 - [x] T0.4 Verificación cruzada de los cuatro documentos, conciliación con el historial local y registro del nombre Graciela en el commit que cierra la fase.
 
 **Fase 1 — Diseño técnico y aprobación**
-- [ ] T1.1 Inventario de herramientas y versiones por SO (§4.3 del Diseño Técnico)
+- [x] T1.1 Inventario de herramientas y versiones por SO verificado. Windows y Ubuntu en WSL 2 inspeccionados. Ausencia de acceso a macOS documentada en §4.3 del Diseño Técnico.
 - [ ] T1.2 Aprobación formal del diseño (estructura, frontmatter, criterio de cierre §10)
 
 **Fase 2 — MVP independiente**
@@ -72,8 +72,8 @@ Toda tarea se considera cerrada solo si cumple **todos** estos criterios:
 
 ### Fase 1 — Diseño técnico
 
-- [ ] Inventario de herramientas realizado por SO con versiones observadas y ausencias de acceso justificadas.
-- [ ] La disponibilidad de herramientas y la evidencia de exportación figuran por separado en §4.3. El piloto de la Fase 2 registra la evidencia de los formatos del MVP.
+- [x] Inventario de herramientas realizado por SO con versiones observadas y ausencias de acceso justificadas.
+- [x] La disponibilidad de herramientas y la evidencia de exportación figuran por separado en §4.3. El piloto de la Fase 2 registra la evidencia de los formatos del MVP.
 - [ ] El usuario aprueba estructura, frontmatter y criterio de cierre antes de la Fase 2.
 
 ### Fase 2 — MVP
@@ -123,7 +123,9 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 ## 6. Estado actual
 
 - **Fase 0:** base documental verificada en `main` y trazabilidad conciliada con el historial local.
-- **Siguiente tarea:** T1.1, inventario por plataforma. T1.2 requiere aprobación formal del diseño.
+- **Fase 1:** T1.1 verificada con inventario en el Diseño Técnico §4.3. T1.2 pendiente de aprobación formal del usuario.
+- **Fases 2–4:** pendientes. Los resultados de exportación e invocación se registran a partir del piloto.
+- **Publicación:** avances en commits locales de `main`.
 
 ---
 
