@@ -176,7 +176,7 @@ Una inspección visual no equivale a una demostración. Que una conversión term
 
 ## 11. Alcance del Diseño Técnico que sigue
 
-Este Spec no decide la implementación. El documento siguiente (`MCE_Technical_Design_v0.1.md`) debe resolver, sin reabrir lo aprobado:
+El [diseño técnico aprobado para el MVP](MCE_Technical_Design_v0.2.md) desarrolla estos puntos:
 
 - Arquitectura concreta de la Skill siguiendo el estándar de Codex (frontmatter `name` + `description`, progressive disclosure, referencias de un nivel).
 - Preflight ejecutable por plataforma y estados operativo-degradado.

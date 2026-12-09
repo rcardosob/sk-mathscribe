@@ -1,11 +1,11 @@
 # Mathematical Communication Engineering (MCE)
-## Technical Design · v0.1
+## Technical Design · v0.2
 
 | Campo | Definición |
 |---|---|
 | Producto | Mathematical Communication Engineering (MCE) |
 | Documento base | `MCE_Product_Spec_v0.2.md`; origen conceptual en `MCE_Product_Document_v0.1.md` §10 |
-| Estado | Diseño técnico inicial para aprobación; sin código ni dependencias instaladas |
+| Estado | Diseño aprobado para el MVP en T1.2 (2026-12-09) |
 | Plataformas | Windows, macOS y Linux |
 | Relación con Sotero (FME) | Independiente; interoperabilidad futura (§9 del Spec) |
 
@@ -231,14 +231,14 @@ Cada entrega produce un registro de trazabilidad con estas claves:
 
 Este registro satisface el requisito de trazabilidad del Spec sin imponer un esquema de intercambio con Sotero en la v1.
 
-## 8. Decisiones técnicas que esta v0.1 resuelve y deja como propuesta
+## 8. Decisiones técnicas y pruebas pendientes
 
 | Decisión | Estado tras este diseño |
 |---|---|
-| Estructura `SKILL.md + references + assets`, sin `scripts/` en v1 | **Propuesta** para aprobación en T1.2 |
-| Frontmatter mínimo `name` + `description` | **Propuesta** |
-| Progressive disclosure con referencias de un nivel | **Propuesta** |
-| Distribución usuario/repo/admin de Codex | **Propuesta** |
+| Estructura `SKILL.md + references + assets`, sin `scripts/` en v1 | Aprobada para el MVP |
+| Frontmatter mínimo `name: graciela` + `description` | Aprobado para el MVP |
+| Referencias de un nivel y carga solo cuando sean pertinentes | Aprobadas para el MVP |
+| Descubrimiento de Codex en el piloto | Alcance de repositorio mediante `.agents/skills/graciela/`. La Skill versionada se conserva en `graciela/`. |
 | Inventario y matriz de compatibilidad por herramienta, versión y SO | Inventario en T1.1. Evidencia de compatibilidad en el piloto y la ampliación. |
 | Motor exacto por formato y ruta OMML | **Pendiente de piloto** (R6) |
 | Formato del contrato de intercambio con Sotero | **Pendiente** hasta estabilizar la Skill |
@@ -254,6 +254,8 @@ Este registro satisface el requisito de trazabilidad del Spec sin imponer un esq
 | Sobreespecificación sin piloto | Nombres de herramientas como candidatos hasta evidencia en la matriz §4.3 |
 
 ## 10. Criterios de aprobación de este diseño
+
+La aprobación del usuario del 2026-12-09 cubre la estructura, el frontmatter y los criterios del piloto de Windows para Markdown, Word y PDF con los tres perfiles. La evidencia del piloto determinará qué rutas funcionan en el entorno probado.
 
 1. La estructura coincide con el estándar vigente de Codex Skills sin campos inventados.
 2. Cada archivo tiene responsabilidad única y condición de lectura explícita.

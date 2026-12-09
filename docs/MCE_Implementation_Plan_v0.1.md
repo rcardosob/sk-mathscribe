@@ -4,9 +4,9 @@
 | Campo | Definición |
 |---|---|
 | Producto | Mathematical Communication Engineering (MCE) |
-| Documentos base | `MCE_Product_Document_v0.1.md`, `MCE_Product_Spec_v0.2.md`, `MCE_Technical_Design_v0.1.md` |
+| Documentos base | `MCE_Product_Document_v0.1.md`, `MCE_Product_Spec_v0.2.md`, `MCE_Technical_Design_v0.2.md` |
 | Modo de trabajo | Directo (sin subagentes) |
-| Estado | En ejecución en `main`. La Fase 2 requiere la aprobación T1.2. |
+| Estado | En ejecución en `main`. Fase 2 autorizada en T1.2. |
 | Regla canónica | Este documento es la única checklist viva de MCE. Las copias en worktrees u otras ramas no son fuente de verdad. |
 
 > **Terminología FME/Sotero.** Formal Mathematical Engineering (FME) es la disciplina de formalización y verificación matemática; **Sotero** es la Skill documentada que la aplica mediante Lean. La integración futura de MCE es con Sotero y los artefactos que produzca. Usa «FME» para la disciplina y «Sotero» para la Skill.
@@ -25,7 +25,7 @@
 
 **Fase 1 — Diseño técnico y aprobación**
 - [x] T1.1 Inventario de herramientas y versiones por SO verificado. Windows y Ubuntu en WSL 2 inspeccionados. Ausencia de acceso a macOS documentada en §4.3 del Diseño Técnico.
-- [ ] T1.2 Aprobación formal del diseño (estructura, frontmatter, criterio de cierre §10)
+- [x] T1.2 El usuario aprobó el diseño del MVP el 2026-12-09. Estructura, frontmatter y criterios registrados en el Diseño Técnico v0.2.
 
 **Fase 2 — MVP independiente**
 - [ ] T2.1 Andamiaje de la Skill (`SKILL.md` + `references/` + `assets/`, sin `scripts/`)
@@ -74,7 +74,7 @@ Toda tarea se considera cerrada solo si cumple **todos** estos criterios:
 
 - [x] Inventario de herramientas realizado por SO con versiones observadas y ausencias de acceso justificadas.
 - [x] La disponibilidad de herramientas y la evidencia de exportación figuran por separado en §4.3. El piloto de la Fase 2 registra la evidencia de los formatos del MVP.
-- [ ] El usuario aprueba estructura, frontmatter y criterio de cierre antes de la Fase 2.
+- [x] El usuario aprobó estructura, frontmatter y criterio de cierre antes de la Fase 2.
 
 ### Fase 2 — MVP
 
@@ -115,7 +115,7 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 
 ## 5. Cambios, versionado y publicación
 
-- Cada documento versiona por separado (Spec v0.2, Diseño v0.1, Plan v0.1). Un cambio de aprobación incrementa la versión del documento afectado sin reescribir los demás.
+- Cada documento versiona por separado. Un cambio de aprobación incrementa la versión del documento afectado y actualiza sus referencias.
 - La checklist de la §0 se actualiza al cerrar cada tarea: marcada, con hash de commit cuando corresponda.
 - Los commits son locales. El `push` lo decide exclusivamente el usuario.
 - La configuración de entornos (`.env`, credenciales, datos locales) no entra en commits ni en artefactos de despliegue; este plan no despliega infraestructura.
@@ -123,8 +123,9 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 ## 6. Estado actual
 
 - **Fase 0:** base documental verificada en `main` y trazabilidad conciliada con el historial local.
-- **Fase 1:** T1.1 verificada con inventario en el Diseño Técnico §4.3. T1.2 pendiente de aprobación formal del usuario.
-- **Fases 2–4:** pendientes. Los resultados de exportación e invocación se registran a partir del piloto.
+- **Fase 1:** T1.1 verificada en `0a37726`. T1.2 completada con aprobación registrada en el Diseño Técnico v0.2.
+- **Fase 2:** siguiente tarea T2.1. Los resultados de exportación e invocación se registran a partir del piloto.
+- **Fases 3–4:** pendientes.
 - **Publicación:** avances en commits locales de `main`.
 
 ---
