@@ -10,4 +10,6 @@ El [modelo de referencia](modelo.md) es un promedio ponderado con dos escenarios
 
 El portátil Windows del piloto produjo cada DOCX con Pandoc 2.12. Word 16.0.20625.20174 exportó el PDF desde ese DOCX. El visor elegido para Markdown fue una vista previa local generada por Pandoc con MathML para Edge. Las [rutas de exportación](../../graciela/references/format-workflows.md) describen cómo repetir el flujo.
 
-T2.3 comprobó que las tres fuentes conservan el anexo, cada DOCX y su vista previa contienen 19 fórmulas, y cada PDF contiene dos páginas. Los resultados de QA se registran en T2.4.
+La [evidencia de QA](QA.md) documenta la fidelidad, la presentación, la edición de ecuaciones en Word y las pruebas de activación.
+
+Para usar el paquete en otro proyecto, coloca la carpeta [graciela](../../graciela/) en `.agents/skills/` de ese proyecto. En una sesión de Codex CLI de ese proyecto puedes seleccionar `$graciela`, escribir «usa a Graciela» o pedir una tarea de escritura matemática por su objetivo. [Guía de descubrimiento de Skills en Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)

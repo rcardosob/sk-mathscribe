@@ -6,7 +6,7 @@
 | Producto | Mathematical Communication Engineering (MCE) |
 | Documentos base | `MCE_Product_Document_v0.1.md`, `MCE_Product_Spec_v0.2.md`, `MCE_Technical_Design_v0.2.md` |
 | Modo de trabajo | Directo (sin subagentes) |
-| Estado | En ejecución en `main`. Fase 2 autorizada en T1.2. |
+| Estado | MVP verificado e integrado en `main`. Ampliación pendiente. |
 | Regla canónica | Este documento es la única checklist viva de MCE. Las copias en worktrees u otras ramas no son fuente de verdad. |
 
 > **Terminología FME/Sotero.** Formal Mathematical Engineering (FME) es la disciplina de formalización y verificación matemática; **Sotero** es la Skill documentada que la aplica mediante Lean. La integración futura de MCE es con Sotero y los artefactos que produzca. Usa «FME» para la disciplina y «Sotero» para la Skill.
@@ -31,7 +31,7 @@
 - [x] T2.1 Andamiaje en `graciela/`. Frontmatter y los siete recursos enlazados verificados. Las recetas operativas corresponden a T2.2.
 - [x] T2.2 Workflows Markdown, Word y PDF con los tres perfiles. Muestra mínima verificada en Windows con Pandoc, Edge y Word.
 - [x] T2.3 Piloto en `docs/pilot/` con un modelo, tres perfiles y nueve entregables. Verificadas la estructura de las fórmulas y la generación de archivos.
-- [ ] T2.4 QA y trazabilidad sobre el piloto; cierre contra definición de éxito del MVP
+- [x] T2.4 QA y trazabilidad verificados en Windows. El [registro del piloto](pilot/QA.md) documenta los formatos y la activación.
 
 **Fase 3 — Ampliación y portabilidad**
 - [ ] T3.1 HTML (MathJax/KaTeX) y PowerPoint (Office nativas)
@@ -80,16 +80,16 @@ Toda tarea se considera cerrada solo si cumple **todos** estos criterios:
 
 Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOCX y PDF con perfiles Scientific, Technical y Executive claramente diferenciados, sin perder condiciones matemáticas relevantes y con evidencia de renderizado correcto en los destinos probados. Las ecuaciones DOCX son nativas y editables cuando se exige.
 
-- [ ] Piloto con un modelo de referencia y colección representativa: inline, fracciones, exponentes, sumatorias, integrales, matrices y multilínea.
-- [ ] Codex encuentra Graciela mediante `$graciela`, una petición en español que la mencione por nombre y una petición editorial compatible sin mencionarla. Una solicitud dedicada a formalizar o demostrar en Lean queda fuera de su ámbito.
-- [ ] Los tres perfiles conservan el significado y presentan adaptación perceptible por audiencia.
-- [ ] DOCX: ecuaciones nativas; excepciones identificadas con motivo.
-- [ ] Markdown: sin delimitadores LaTeX sin procesar en el visor objetivo.
-- [ ] PDF: paginación, legibilidad, fuentes, recortes y numeración verificados.
-- [ ] Referencias cruzadas sin referencias rotas ni etiquetas duplicadas.
-- [ ] Si el material de origen indica estados de verificación formal, la publicación los conserva. El intercambio con Sotero se prueba en la Fase 4.
-- [ ] Degradado: si falta una dependencia, lo inviable se declara y no se certifica.
-- [ ] Reproducibilidad: fuentes, herramientas y decisiones registradas.
+- [x] Piloto con un modelo de referencia y fórmulas en línea, fracciones, exponentes, sumatorias, integrales, matrices y multilínea.
+- [x] Codex cargó Graciela con `$graciela`, una mención en español y una petición compatible por intención. El caso dedicado a Lean seleccionó Sotero.
+- [x] Los tres perfiles conservan el significado y presentan adaptación perceptible por audiencia.
+- [x] DOCX con ecuaciones nativas y una prueba de edición por perfil.
+- [x] Markdown renderizado en la vista MathML local con Edge.
+- [x] PDF con paginación, legibilidad, fuentes, recortes y numeración verificados.
+- [x] Referencias internas y destinos verificados en los tres formatos.
+- [x] La publicación conserva como pendiente el estado de verificación formal de la fuente. El intercambio con Sotero se prueba en la Fase 4.
+- [x] El caso de prueba con LuaLaTeX ausente devolvió la fuente y dejó pendiente el PDF obligatorio.
+- [x] Fuentes, huellas, herramientas y decisiones registradas.
 
 ### Fase 3 — Ampliación
 
@@ -124,7 +124,7 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 
 - **Fase 0:** base documental verificada en `main` y trazabilidad conciliada con el historial local.
 - **Fase 1:** T1.1 verificada en `0a37726`. T1.2 completada con aprobación registrada en el Diseño Técnico v0.2.
-- **Fase 2:** T2.1 en `4699661` y T2.2 en `27785b0`. T2.3 generó y verificó la estructura del piloto. Siguiente tarea T2.4, QA y trazabilidad.
+- **Fase 2:** T2.1 en `4699661`, T2.2 en `27785b0` y T2.3 en `46aa9d1`. T2.4 cierra el MVP de Windows con evidencia en `docs/pilot/QA.md`.
 - **Fases 3–4:** pendientes.
 - **Publicación:** avances en commits locales de `main`.
 

@@ -175,7 +175,7 @@ Windows ofrece el entorno inicial para el piloto. Para Markdown, se declara el v
 
 | SO | Markdown | DOCX | PDF | HTML | PPTX | Notas |
 |---|---|---|---|---|---|---|
-| Windows | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
+| Windows | Pandoc 2.12, vista MathML en Edge 158.0.4370.61 | Pandoc 2.12 a OMML y Word 16.0.20625.20174 para la edición | Exportación desde DOCX con Word 16.0.20625.20174 | pendiente (ampliación) | pendiente (ampliación) | [Evidencia del MVP](pilot/QA.md) |
 | macOS | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
 | Linux | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
 
