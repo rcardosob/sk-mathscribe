@@ -2,11 +2,11 @@
 
 El [modelo de referencia](modelo.md) es un promedio ponderado con dos escenarios sintéticos. Cada versión cambia la presentación inicial y conserva el mismo anexo matemático y el estado de la evidencia.
 
-| Perfil | Markdown | Word | PDF |
-|---|---|---|---|
-| Científico | [Fuente](scientific.md) | [DOCX](scientific.docx) | [PDF](scientific.pdf) |
-| Técnico | [Fuente](technical.md) | [DOCX](technical.docx) | [PDF](technical.pdf) |
-| Ejecutivo | [Fuente](executive.md) | [DOCX](executive.docx) | [PDF](executive.pdf) |
+| Perfil | Markdown | Word | PDF | HTML | PowerPoint |
+|---|---|---|---|---|---|
+| Científico | [Fuente](scientific.md) | [DOCX](scientific.docx) | [PDF](scientific.pdf) | [HTML](scientific.html) | [PPTX](scientific.pptx) |
+| Técnico | [Fuente](technical.md) | [DOCX](technical.docx) | [PDF](technical.pdf) | [HTML](technical.html) | [PPTX](technical.pptx) |
+| Ejecutivo | [Fuente](executive.md) | [DOCX](executive.docx) | [PDF](executive.pdf) | [HTML](executive.html) | [PPTX](executive.pptx) |
 
 El portátil Windows del piloto produjo cada DOCX con Pandoc 2.12. Word 16.0.20625.20174 exportó el PDF desde ese DOCX. El visor elegido para Markdown fue una vista previa local generada por Pandoc con MathML para Edge. Las [rutas de exportación](../../graciela/references/format-workflows.md) describen cómo repetir el flujo.
 

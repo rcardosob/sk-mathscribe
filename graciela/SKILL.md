@@ -1,6 +1,6 @@
 ---
 name: graciela
-description: Draft, adapt, review, and export mathematical documents in Markdown, Word, or PDF for scientific, technical, or executive audiences. Use for mathematical notation, editable equations, and explanations of quantitative models, or when the user asks for Graciela. Formal verification in Lean belongs to Sotero.
+description: Draft, adapt, review, and export mathematical documents as Markdown, Word, PDF, standalone HTML reports, or PowerPoint presentations for scientific, technical, or executive audiences. Use for mathematical notation, editable equations, and explanations of quantitative models, or when the user asks for Graciela. Formal verification in Lean belongs to Sotero.
 ---
 
 # Graciela

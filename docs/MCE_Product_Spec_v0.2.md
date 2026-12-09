@@ -99,7 +99,7 @@ LaTeX es la representación preferente de expresiones intercambiables. El agente
 | Markdown (.md) | LaTeX inline/bloque | Fuente portable y renderizable | Verificar dialecto y visor destino |
 | Word (.docx) | OMML + Pandoc u otro flujo compatible | Ecuaciones nativas y editables | Inspeccionar estructura y renderizado; no asumir cobertura total de macros |
 | PDF (.pdf) | LuaLaTeX/XeLaTeX o conversión adecuada | Tipografía profesional y paginación estable | Mantener fuente editable separada |
-| HTML (.html) | MathJax o KaTeX | Renderizado adaptable a pantalla | Accesibilidad, macros y recursos locales/offline si aplica |
+| HTML (.html) | MathML integrado para lectura local en Edge. MathJax o KaTeX según el destino | Renderizado adaptable a pantalla | Accesibilidad, macros y recursos locales/offline si aplica |
 | PowerPoint (.pptx) | Office nativas o SVG como alternativa | Fórmulas legibles integradas en la diapositiva | Comprobar editabilidad real en la versión objetivo |
 
 Pandoc es candidato transversal, no dependencia obligatoria. Las imágenes rasterizadas son excepción justificada, no el default. **Ninguna compatibilidad específica se considera probada en la v0.1**: la selección de librerías, motores, versiones y rutas concretas pertenece al Diseño Técnico y al piloto (§§7 y 13).

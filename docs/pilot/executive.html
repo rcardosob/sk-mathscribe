@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promedio ponderado — perfil ejecutivo</title>
+<style>
+  html { color: #202830; background: white; }
+  body { max-width: 68ch; margin: auto; padding: 1rem; font: 1.125rem/1.6 Georgia, serif; }
+  h1, h2 { line-height: 1.2; }
+  h2 { margin-top: 1.7em; }
+  a { color: #124e78; }
+  math[display="block"] { margin: 1em 0; max-width: 100%; overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+<h1 id="promedio-ponderado-perfil-ejecutivo">Promedio ponderado — perfil ejecutivo</h1>
+<h2 id="lectura-para-la-decisión">Lectura para la decisión</h2>
+<p>El primer escenario obtiene <strong>0.76</strong> frente a <strong>0.72</strong> del segundo en la escala de 0 a 1. Usa el resultado como comparación ilustrativa bajo la ponderación acordada. El orden puede variar al cambiar los pesos, así que comprueba su sensibilidad antes de usarlo para una decisión.</p>
+<p>Esta lectura requiere indicadores normalizados y pesos no negativos que sumen uno. El cálculo está en la <a href="#ecuación-5">ecuación (5)</a>. La distancia entre escenarios y la media temporal son diagnósticos complementarios del anexo metodológico.</p>
+<h2 id="ecuación-1">Ecuación 1</h2>
+<p>El modelo usa <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>q</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>q</mi><mi>n</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">q=(q_1,\ldots,q_n)</annotation></semantics></math> y <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>w</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>w</mi><mi>n</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">w=(w_1,\ldots,w_n)</annotation></semantics></math>, con <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n\geq 1</annotation></semantics></math>. Los indicadores <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>q</mi><mi>i</mi></msub><annotation encoding="application/x-tex">q_i</annotation></semantics></math> son adimensionales y pertenecen a <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,1]</annotation></semantics></math>. Los pesos son adimensionales, cumplen <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>w</mi><mi>i</mi></msub><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w_i\geq 0</annotation></semantics></math> y suman uno. Así se obtiene el puntaje adimensional <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> en <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,1]</annotation></semantics></math>.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>q</mi><mo>,</mo><mi>w</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>w</mi><mi>i</mi></msub><msub><mi>q</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">
+S(q,w)=\sum_{i=1}^{n}w_i q_i
+</annotation></semantics></math></p>
+<h2 id="ecuación-2">Ecuación 2</h2>
+<p>El ejemplo usa <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.6</mn><mo>,</mo><mn>0.4</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">w=(0.6,0.4)</annotation></semantics></math>. Cada fila de <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math> es un escenario y el orden de sus columnas coincide con el de los pesos.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center"><mn>0.8</mn></mtd><mtd columnalign="center"><mn>0.7</mn></mtd></mtr><mtr><mtd columnalign="center"><mn>0.6</mn></mtd><mtd columnalign="center"><mn>0.9</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">
+Q=\begin{pmatrix}0.8&amp;0.7\\0.6&amp;0.9\end{pmatrix}
+</annotation></semantics></math></p>
+<h2 id="ecuación-3">Ecuación 3</h2>
+<p>La distancia cuadrática media <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> compara los dos escenarios sobre los mismos indicadores. Es un diagnóstico separado que emplea los mismos pesos.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mfrac><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>w</mi><mi>i</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>Q</mi><mrow><mn>1</mn><mi>i</mi></mrow></msub><mo>−</mo><msub><mi>Q</mi><mrow><mn>2</mn><mi>i</mi></mrow></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><mrow><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>w</mi><mi>i</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">
+D=\frac{\sum_{i=1}^{n}w_i (Q_{1i}-Q_{2i})^2}{\sum_{i=1}^{n}w_i}
+</annotation></semantics></math></p>
+<h2 id="ecuación-4">Ecuación 4</h2>
+<p>Si el primer indicador se observa sobre tiempo normalizado <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>∈</mo><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">t\in[0,1]</annotation></semantics></math> y se modela como <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mn>1</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">q_1(t)=t</annotation></semantics></math>, su media temporal <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> es un diagnóstico separado.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><msub><mi>q</mi><mn>1</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">
+A=\int_0^1 q_1(t)\,dt=\frac{1}{2}
+</annotation></semantics></math></p>
+<h2 id="ecuación-5">Ecuación 5</h2>
+<p>Las dos filas muestran la aplicación de la <a href="#ecuación-1">ecuación (1)</a> a los escenarios de la <a href="#ecuación-2">ecuación (2)</a>.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right"><msub><mi>S</mi><mn>1</mn></msub></mtd><mtd columnalign="left"><mo>=</mo><mn>0.6</mn><mo stretchy="false" form="prefix">(</mo><mn>0.8</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0.4</mn><mo stretchy="false" form="prefix">(</mo><mn>0.7</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.76</mn></mtd></mtr><mtr><mtd columnalign="right"><msub><mi>S</mi><mn>2</mn></msub></mtd><mtd columnalign="left"><mo>=</mo><mn>0.6</mn><mo stretchy="false" form="prefix">(</mo><mn>0.6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>0.4</mn><mo stretchy="false" form="prefix">(</mo><mn>0.9</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.72</mn></mtd></mtr></mtable><annotation encoding="application/x-tex">
+\begin{aligned}
+S_1&amp;=0.6(0.8)+0.4(0.7)=0.76\\
+S_2&amp;=0.6(0.6)+0.4(0.9)=0.72
+\end{aligned}
+</annotation></semantics></math></p>
+<p><strong>Evidencia del modelo.</strong> Ejemplo sintético y derivaciones algebraicas. El material de origen declara pendiente la verificación formal en Lean.</p>
+</main>
+</body>
+</html>

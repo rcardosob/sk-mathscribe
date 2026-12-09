@@ -6,7 +6,7 @@
 | Producto | Mathematical Communication Engineering (MCE) |
 | Documentos base | `MCE_Product_Document_v0.1.md`, `MCE_Product_Spec_v0.2.md`, `MCE_Technical_Design_v0.2.md` |
 | Modo de trabajo | Directo (sin subagentes) |
-| Estado | MVP verificado e integrado en `main`. Ampliación pendiente. |
+| Estado | MVP verificado e integrado en `main`. HTML y PowerPoint validados en Windows. |
 | Regla canónica | Este documento es la única checklist viva de MCE. Las copias en worktrees u otras ramas no son fuente de verdad. |
 
 > **Terminología FME/Sotero.** Formal Mathematical Engineering (FME) es la disciplina de formalización y verificación matemática; **Sotero** es la Skill documentada que la aplica mediante Lean. La integración futura de MCE es con Sotero y los artefactos que produzca. Usa «FME» para la disciplina y «Sotero» para la Skill.
@@ -34,7 +34,7 @@
 - [x] T2.4 QA y trazabilidad verificados en Windows. El [registro del piloto](pilot/QA.md) documenta los formatos y la activación.
 
 **Fase 3 — Ampliación y portabilidad**
-- [ ] T3.1 HTML (MathJax/KaTeX) y PowerPoint (Office nativas)
+- [x] T3.1 HTML autónomo con MathML nativo en Edge y PowerPoint con ecuaciones Office editables en Windows. [Evidencia y alcance](pilot/QA.md).
 - [ ] T3.2 Pruebas en Windows, macOS y Linux; limitaciones documentadas
 
 **Fase 4 — Integración Sotero (FME) + MCE**
@@ -93,7 +93,7 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 
 ### Fase 3 — Ampliación
 
-- [ ] HTML y PPTX con sus gates propios (accesibilidad, recursos locales, editabilidad real en la versión objetivo).
+- [x] HTML y PPTX en Windows con sus gates propios (accesibilidad, recursos locales, editabilidad real en la versión objetivo).
 - [ ] Matriz de compatibilidad §4.3 llena (o con ausencias justificadas) en cada SO.
 - [ ] Limitaciones documentadas por plataforma.
 
@@ -125,7 +125,8 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 - **Fase 0:** base documental verificada en `main` y trazabilidad conciliada con el historial local.
 - **Fase 1:** T1.1 verificada en `0a37726`. T1.2 completada con aprobación registrada en el Diseño Técnico v0.2.
 - **Fase 2:** T2.1 en `4699661`, T2.2 en `27785b0` y T2.3 en `46aa9d1`. T2.4 cierra el MVP de Windows con evidencia en `docs/pilot/QA.md`.
-- **Fases 3–4:** pendientes.
+- **Fase 3:** T3.1 verificada en Windows. T3.2 pendiente de validación de portabilidad.
+- **Fase 4:** pendiente.
 - **Publicación:** avances en commits locales de `main`.
 
 ---

@@ -31,3 +31,23 @@ Inspect `word/document.xml` inside the DOCX for Office Math elements in the name
 Prefer the available LaTeX engine when it meets the template or publishing requirements. For Windows with Word and no compatible LaTeX engine, export the visually reviewed DOCX to PDF using Word. Record the source file, the DOCX intermediate and renderer versions. Keep the Markdown source and DOCX. Inspect every PDF page for readable formulas, line breaks, glyphs, references and clipping.
 
 When the requested format has no usable route, deliver the available source or formats with the specific blocker and the checks still pending. For other formats, verify the target, tool and editability requirements before promising compatibility.
+
+## HTML reports
+
+For an offline report in a browser supporting native MathML, convert inline and display TeX to MathML at export time. The bundled [report template](../assets/report.html) embeds its styles and uses the source's first heading as the visible title. Set the document language and browser title to match the report. From the source directory, supply the path to the installed template:
+
+```powershell
+pandoc --from=markdown+tex_math_dollars --to=html5 --standalone --mathml --template="$skillDir/assets/report.html" -M lang=es -M "pagetitle=Informe técnico" -o report.html source.md
+```
+
+Set `$skillDir` to the Graciela package directory. For user templates preserve heading structure, language, viewport and math markup. Package any linked images or fonts for offline delivery. If the target mandates MathJax or KaTeX, select that renderer, include its required scripts, styles and fonts locally for offline use, and verify its macros and accessibility in that browser. Compare the rendered equations with the source, resolve internal links, inspect the accessibility tree and check narrow layout and zoom. Reopen with network access blocked before declaring offline support.
+
+## PowerPoint presentations
+
+Structure the source around one point per slide. With the pilot layout, a level-one heading opens a section and each level-two heading starts a content slide. Keep equations in TeX, give slide headings unique anchors for cross-references, and split dense explanations before export.
+
+```powershell
+pandoc --from=markdown+tex_math_dollars --to=pptx --slide-level=2 -o slides.pptx source.md
+```
+
+Use the supplied PowerPoint theme with `--reference-doc` when applicable. Inspect the slide XML for native Office Math, check slide jump targets and review each rendered slide at presentation size. In a disposable copy edit a symbol inside an equation in the target version of PowerPoint, save it, and confirm the change survives as native math. Record the version and any exceptions. When native editing is required, a picture alone leaves the requirement open. If the brief allows an SVG fallback, identify the affected formulas and retain their editable source.

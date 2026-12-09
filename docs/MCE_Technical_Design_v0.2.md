@@ -175,7 +175,7 @@ Windows ofrece el entorno inicial para el piloto. Para Markdown, se declara el v
 
 | SO | Markdown | DOCX | PDF | HTML | PPTX | Notas |
 |---|---|---|---|---|---|---|
-| Windows | Pandoc 2.12, vista MathML en Edge 158.0.4370.61 | Pandoc 2.12 a OMML y Word 16.0.20625.20174 para la edición | Exportación desde DOCX con Word 16.0.20625.20174 | pendiente (ampliación) | pendiente (ampliación) | [Evidencia del MVP](pilot/QA.md) |
+| Windows | Pandoc 2.12, vista MathML en Edge 158.0.4370.61 | Pandoc 2.12 a OMML y Word 16.0.20625.20174 para la edición | Exportación desde DOCX con Word 16.0.20625.20174 | Pandoc 2.12 y MathML integrado en Edge 158, con HTTP y HTTPS bloqueados | Pandoc 2.12, OMML editable en PowerPoint 16.0.20625.20174 | [Evidencia del piloto](pilot/QA.md) |
 | macOS | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
 | Linux | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
 
@@ -190,7 +190,7 @@ Principio transversal: una sola fuente matemática (LaTeX) y un único brief edi
 | Markdown (.md) | LaTeX inline/bloque; verificar dialecto del visor | Ajustar sintaxis al visor; declarar macros no soportadas | Sin delimitadores sin procesar en el visor objetivo |
 | Word (.docx) | Flujo OMML (Pandoc u otro compatible); ecuaciones Office nativas | SVG vectorial documentado como no editable | Inspeccionar estructura DOCX + renderizado; listar excepciones raster |
 | PDF (.pdf) | LaTeX (LuaLaTeX/XeLaTeX) o conversión adecuada; fuente editable separada | Entrega degradada sin PDF y pendientes declarados | Paginación, legibilidad, fuentes y recortes verificados |
-| HTML (.html) | MathJax o KaTeX | Declarar macros no soportadas y recursos requeridos | Renderizado adaptable, accesibilidad básica y offline si se promete |
+| HTML (.html) | MathML integrado para el informe local en Edge. MathJax o KaTeX si lo exige el destino | Declarar macros no soportadas y recursos requeridos | Renderizado adaptable, accesibilidad básica y offline si se promete |
 | PowerPoint (.pptx) | Office nativas o SVG | Declarar pérdida de editabilidad | Legibilidad al tamaño previsto; sin desbordamientos |
 
 Reglas duras:
