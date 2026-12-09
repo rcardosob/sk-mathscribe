@@ -10,7 +10,7 @@ Apply Mathematical Communication Engineering (MCE) to mathematical documents. Pr
 ## Choose the workflow
 
 - Use this skill when the user asks for Graciela or needs to draft or edit mathematical notes, adapt a model or proof for an audience, audit its notation, or publish a mathematical document. This includes requests such as «usa a Graciela» and «redacta estas anotaciones con ecuaciones editables».
-- Use Sotero, when available, for tasks devoted to formalizing or verifying a claim in Lean. If the user requests both formal verification and publication, keep the results and responsibilities distinct. Carry over each formal verification status and evidence reference only when the source states it.
+- Use Sotero, when available, for tasks devoted to formalizing or verifying a claim in Lean. If the user requests both formal verification and publication, keep the results and responsibilities distinct. Carry over each formal verification status and evidence reference only when the source states it. Read [Sotero exchange and publication contract](references/sotero-integration.md) when a source includes Lean verification evidence or the user asks to publish verified mathematical results.
 
 ## Work from the source
 

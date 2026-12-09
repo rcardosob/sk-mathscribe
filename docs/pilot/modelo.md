@@ -45,4 +45,4 @@ S_2&=0.6(0.6)+0.4(0.9)=0.72
 \end{aligned}
 $$
 
-**Evidencia del modelo.** Ejemplo sintético y derivaciones algebraicas. El material de origen declara pendiente la verificación formal en Lean.
+**Evidencia del modelo.** Ejemplo sintético y derivaciones algebraicas. Sotero verificó en Lean 4.36.0 que el puntaje está entre 0 y 1 bajo las hipótesis declaradas (O-01), y confirmó exactamente 0.76 y 0.72 para los escenarios publicados (O-02 y O-03). Consulta la [evidencia de verificación](sotero-integration.md).

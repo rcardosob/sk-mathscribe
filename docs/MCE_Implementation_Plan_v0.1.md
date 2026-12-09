@@ -35,17 +35,17 @@
 
 **Fase 3 — Ampliación y portabilidad**
 - [x] T3.1 HTML autónomo con MathML nativo en Edge y PowerPoint con ecuaciones Office editables en Windows. [Evidencia y alcance](pilot/QA.md).
-- [ ] T3.2 Pruebas en Windows, macOS y Linux; limitaciones documentadas
+- [ ] T3.2 Validación multiplataforma diferida. La ejecución en Windows basta para avanzar con la integración Sotero. Retomar macOS y Linux tras T4.2, cuando haya hardware adecuado.
 
 **Fase 4 — Integración Sotero (FME) + MCE**
-- [ ] T4.1 Contrato de intercambio sobre un modelo realmente verificado en Lean
-- [ ] T4.2 Validación de que la publicación conserva propiedades, condiciones y estado de obligaciones
+- [x] T4.1 Contrato probado con el modelo aprobado del promedio ponderado, obligaciones O-01–O-03 y evidencia Lean. [Contrato y resultados](pilot/sotero-integration.md)
+- [x] T4.2 El modelo fuente y los tres perfiles Markdown enlazan las obligaciones, condiciones y resultados verificados; el contrato de Graciela define la comprobación para futuras adaptaciones. [QA de integración](pilot/sotero-integration.md)
 
-Cada fase se cierra con: implementación → verificación enfocada y completa relevante → corrección de hallazgos → validación de cierre → commit local. No se inicia la siguiente fase mientras la actual tenga pruebas o hallazgos pendientes. **No se hace `push`**; esa decisión es exclusivamente del usuario.
+Cada fase se cierra con: implementación → verificación enfocada y completa relevante → corrección de hallazgos → validación de cierre → commit local. No se inicia la Fase 4 sin verificar HTML y PowerPoint en Windows. La portabilidad de T3.2 se difiere hasta cerrar la integración. **No se hace `push`**; esa decisión es exclusivamente del usuario.
 
 ## 1. Orden de ejecución obligatorio
 
-1. **Fase 0 → Fase 1 → Fase 2 → Fase 3 → Fase 4.** No se salta fases ni se paraleliza lo que depende de aprobación previa.
+1. **Fase 0 → Fase 1 → Fase 2 → T3.1 → Fase 4 → T3.2.** T3.2 queda diferida hasta disponer de hardware macOS adecuado.
 2. La integración con Sotero (Fase 4) espera a que la Skill Sotero esté estabilizada (§13 de la v0.1).
 3. Sin aprobación del diseño técnico no se escribe `SKILL.md` definitivo: se trabaja con stubs marcados como `pendiente de aprobación`.
 
@@ -126,7 +126,7 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 - **Fase 1:** T1.1 verificada en `0a37726`. T1.2 completada con aprobación registrada en el Diseño Técnico v0.2.
 - **Fase 2:** T2.1 en `4699661`, T2.2 en `27785b0` y T2.3 en `46aa9d1`. T2.4 cierra el MVP de Windows con evidencia en `docs/pilot/QA.md`.
 - **Fase 3:** T3.1 verificada en Windows. T3.2 pendiente de validación de portabilidad.
-- **Fase 4:** pendiente.
+- **Fase 4:** T4.1 y T4.2 cerradas en Windows con evidencia Lean y publicación enlazada.
 - **Publicación:** avances en commits locales de `main`.
 
 ---

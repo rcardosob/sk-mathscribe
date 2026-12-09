@@ -13,3 +13,5 @@ El portátil Windows del piloto produjo cada DOCX con Pandoc 2.12. Word 16.0.206
 La [evidencia de QA](QA.md) documenta la fidelidad, la presentación, la edición de ecuaciones en Word y las pruebas de activación.
 
 Para usar el paquete en otro proyecto, coloca la carpeta [graciela](../../graciela/) en `.agents/skills/` de ese proyecto. En una sesión de Codex CLI de ese proyecto puedes seleccionar `$graciela`, escribir «usa a Graciela» o pedir una tarea de escritura matemática por su objetivo. [Guía de descubrimiento de Skills en Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+
+La [integración con Sotero](sotero-integration.md) documenta la verificación Lean de las propiedades generales y los dos escenarios exactos. El [paquete Lean del piloto](lean/WeightedIndex/Scenarios.lean) enlaza sus declaraciones y auditoría.
