@@ -165,7 +165,7 @@ T1.1 registra por SO las herramientas disponibles, sus versiones y cualquier lí
 |---|---|---|---|
 | Windows 26H2, compilación 26300, x64, PowerShell 7.6.11 | Codex CLI 0.174.0. Pandoc 2.12 anuncia los escritores `gfm`, `docx` y `latex`. | Word y PowerPoint 16.0.20625.20174, Edge 158.0.4370.61 y Chrome 158.0.8127.108. Versiones leídas de los ejecutables. | Los motores LuaLaTeX y XeLaTeX no aparecieron en `PATH` ni en las rutas habituales consultadas. LibreOffice tampoco apareció en las ubicaciones revisadas. |
 | Ubuntu 24.04.4 LTS, x86_64, WSL 2 | El comando `codex` apunta a la instalación de Windows y falla porque falta `@openai/codex-linux-x64`. Pandoc y los motores de PDF consultados no aparecieron en `PATH`. | LibreOffice, Firefox, Chromium y `pdfinfo` no aparecieron en `PATH`. | WSL permitió el inventario de Ubuntu. La ejecución de la Skill y la exportación en Linux quedan pendientes. |
-| macOS | Sin acceso durante T1.1. | Sin acceso durante T1.1. | La corrida posterior de T3.2 observó macOS Ventura 13.7.8 (22H730), Intel x86_64 y zsh. Se usaron Codex CLI 0.175.0, Pandoc 2.12, Chrome 158.0.8127.108, Word 16.56 y PowerPoint 16.56. |
+| macOS | Sin acceso durante T1.1. | Sin acceso durante T1.1. | La validación parcial posterior de T3.2 observó macOS Ventura 13.7.8 (22H730), Intel x86_64 y zsh. Se usaron Codex CLI 0.175.0, Pandoc 2.12, Chrome 158.0.8127.108, Word 16.56 y PowerPoint 16.56. |
 
 El inventario se obtuvo con `Get-Command`, las versiones de archivo de los ejecutables de Windows, `codex --version`, `pandoc --version` y `pandoc --list-output-formats`. En WSL se consultaron `/etc/os-release`, `uname`, `command -v` y `codex --version`. «No detectado» describe el alcance de estas consultas.
 

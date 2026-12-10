@@ -7,7 +7,7 @@
 | Tipo | Agent Skill reutilizable para Codex CLI |
 | Documento base | `MCE_Product_Document_v0.1.md` en esta carpeta |
 | Estado de este documento | Aprobado para el MVP en T1.2 (2026-12-09). Graciela validada en Windows y macOS en las rutas del piloto. Linux sigue pendiente en T3.2. |
-| Alcance de esta versión | Aclara lo que la v0.1 deja ambiguo para que el Diseño Técnico pueda resolverlo sin adivinar. Tras la aprobación, describe el producto implementado y validado en Windows |
+| Alcance de esta versión | Aclara lo que la v0.1 deja ambiguo para que el Diseño Técnico pueda resolverlo sin adivinar. Tras la aprobación, describe el producto implementado y las rutas validadas en Windows y macOS |
 | Ecosistema | Mithril Mountain |
 | Plataformas objetivo | Windows, macOS y Linux |
 | Relación con Sotero (FME) | Independiente, complementaria e interoperable |

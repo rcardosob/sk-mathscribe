@@ -41,7 +41,7 @@
 - [x] T4.1 Contrato probado con el modelo aprobado del promedio ponderado, obligaciones O-01–O-03 y evidencia Lean. [Contrato y resultados](pilot/sotero-integration.md)
 - [x] T4.2 Los tres perfiles y sus doce exportaciones conservan obligaciones, condiciones y estados. El usuario aprobó la inspección visual final de HTML, PDF y PPTX. [Estado y evidencia](pilot/QA.md)
 
-Cada fase se cierra con: implementación → verificación enfocada y completa relevante → corrección de hallazgos → validación de cierre → commit local. No se inicia la Fase 4 sin verificar HTML y PowerPoint en Windows. La portabilidad de T3.2 se difiere hasta cerrar la integración. **No se hace `push`**; esa decisión es exclusivamente del usuario.
+Cada fase se cierra con: implementación → verificación enfocada y completa relevante → corrección de hallazgos → validación de cierre → commit local. No se inicia la Fase 4 sin verificar HTML y PowerPoint en Windows. La validación de portabilidad de T3.2 se ejecuta después de cerrar la integración. **No se hace `push`**; esa decisión es exclusivamente del usuario.
 
 ## 1. Orden de ejecución obligatorio
 
