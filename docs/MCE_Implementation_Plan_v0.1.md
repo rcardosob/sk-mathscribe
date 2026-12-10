@@ -39,7 +39,7 @@
 
 **Fase 4 — Integración Sotero (FME) + MCE**
 - [x] T4.1 Contrato probado con el modelo aprobado del promedio ponderado, obligaciones O-01–O-03 y evidencia Lean. [Contrato y resultados](pilot/sotero-integration.md)
-- [x] T4.2 El modelo fuente y los tres perfiles Markdown enlazan las obligaciones, condiciones y resultados verificados; el contrato de Graciela define la comprobación para futuras adaptaciones. [QA de integración](pilot/sotero-integration.md)
+- [x] T4.2 Los tres perfiles y sus doce exportaciones conservan obligaciones, condiciones y estados. El usuario aprobó la inspección visual final de HTML, PDF y PPTX. [Estado y evidencia](pilot/QA.md)
 
 Cada fase se cierra con: implementación → verificación enfocada y completa relevante → corrección de hallazgos → validación de cierre → commit local. No se inicia la Fase 4 sin verificar HTML y PowerPoint en Windows. La portabilidad de T3.2 se difiere hasta cerrar la integración. **No se hace `push`**; esa decisión es exclusivamente del usuario.
 
@@ -126,7 +126,7 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 - **Fase 1:** T1.1 verificada en `0a37726`. T1.2 completada con aprobación registrada en el Diseño Técnico v0.2.
 - **Fase 2:** T2.1 en `4699661`, T2.2 en `27785b0` y T2.3 en `46aa9d1`. T2.4 cierra el MVP de Windows con evidencia en `docs/pilot/QA.md`.
 - **Fase 3:** T3.1 verificada en Windows. T3.2 pendiente de validación de portabilidad.
-- **Fase 4:** T4.1 y T4.2 cerradas en Windows con evidencia Lean y publicación enlazada.
+- **Fase 4:** T4.1 y T4.2 cerradas en Windows. Mac/Linux diferido en T3.2.
 - **Publicación:** avances en commits locales de `main`.
 
 ---

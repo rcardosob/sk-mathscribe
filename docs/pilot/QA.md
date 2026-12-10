@@ -4,7 +4,7 @@ Piloto del 2026-12-09 en Windows x64, compilación 26300. La [fuente canónica](
 
 ## Fidelidad y presentación
 
-Los tres perfiles conservan íntegro el anexo matemático de la fuente. El científico explica la cota del puntaje, el técnico expone el contrato de cálculo y el ejecutivo abre con los resultados y su sensibilidad a los pesos. Revisé la matriz, la integral, los límites de suma, la fracción, los índices, los exponentes y el bloque multilínea en los formatos generados. El ejemplo conserva la verificación formal en Lean como pendiente.
+Los tres perfiles conservan íntegro el anexo matemático de la fuente. El científico explica la cota del puntaje, el técnico expone el contrato de cálculo y el ejecutivo abre con los resultados y su sensibilidad a los pesos. Revisé la matriz, la integral, los límites de suma, la fracción, los índices, los exponentes y el bloque multilínea en los formatos generados. La corrida de integración del 2026-12-10 incorpora los resultados formales descritos en el registro de [integración con Sotero](sotero-integration.md).
 
 | Perfil | Markdown en Edge | Word | PDF |
 |---|---|---|---|
@@ -52,3 +52,11 @@ SHA-256 del texto en UTF-8 con saltos LF. Cada fila identifica la fuente editabl
 | `executive.md` | `97fb4225cafbd9f7d85713f5ad5b60fa1f71d94e189a5ba8e2050fdfe2b338f0` |
 
 El cierre cubre las rutas observadas en Windows. El renderizador de GitHub, los motores PDF de LaTeX y las exportaciones en macOS y Linux quedan pendientes de pruebas específicas.
+
+## Corrida de publicación con evidencia Sotero
+
+El 2026-12-10 regeneré los DOCX, PDF, HTML y PPTX de los perfiles científico, técnico y ejecutivo desde sus fuentes Markdown actualizadas. La inspección del texto extraído confirmó que los doce archivos conservan O-01, O-02, O-03, sus resultados y condiciones. Cada DOCX conserva 19 estructuras OMML. Cada PPTX conserva 19 ecuaciones Office nativas. Word produjo los tres PDF, de dos páginas cada uno.
+
+Los HTML regenerados contienen 19 fórmulas MathML y el enlace al registro de evidencia, además de sus enlaces internos. La ejecución automatizada repetida en Edge se detuvo porque el validador esperaba solo enlaces internos. El usuario completó y aprobó la inspección visual de los nueve archivos HTML, PDF y PPTX regenerados. Con esa revisión, la presentación de la integración queda validada en los formatos probados.
+
+T4.1 y T4.2 quedan cerradas en Windows. La validación macOS/Linux sigue diferida según el plan.
