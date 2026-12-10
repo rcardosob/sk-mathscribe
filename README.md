@@ -2,7 +2,7 @@
 
 Graciela es una Agent Skill para Codex que ayuda a redactar, adaptar, revisar y publicar documentos matemáticos. Conserva el significado de la fuente mientras adapta la explicación a públicos científicos, técnicos o ejecutivos.
 
-Graciela es independiente y complementaria a Sotero: Graciela se ocupa de la comunicación y publicación; Sotero se ocupa de la formalización y verificación matemática con Lean. Una buena presentación no constituye una demostración formal.
+Graciela es independiente y complementaria a la Skill Sotero: Graciela se ocupa de la comunicación y publicación; Sotero se ocupa de la formalización y verificación matemática con Lean. Una buena presentación no constituye una demostración formal.
 
 ## Capacidades
 
