@@ -176,7 +176,7 @@ Windows ofrece el entorno inicial para el piloto. Para Markdown, se declara el v
 | SO | Markdown | DOCX | PDF | HTML | PPTX | Notas |
 |---|---|---|---|---|---|---|
 | Windows | Pandoc 2.12, vista MathML en Edge 158.0.4370.61 | Pandoc 2.12 a OMML y Word 16.0.20625.20174 para la edición | Exportación desde DOCX con Word 16.0.20625.20174 | Pandoc 2.12 y MathML integrado en Edge 158, con HTTP y HTTPS bloqueados | Pandoc 2.12, OMML editable en PowerPoint 16.0.20625.20174 | [Evidencia del piloto](pilot/QA.md) |
-| macOS Ventura 13.7.8, Intel | Vista local MathML en Chrome 158 | Pandoc 2.12 a OMML. Aprobación visual del usuario. Edición pendiente. | Pendiente de exportación desde DOCX y revisión. | MathML local en Chrome 158. Aprobación visual del usuario. Captura a 375 px en revisión. | Pandoc 2.12 a OMML. Aprobación visual del usuario tras separar la evidencia en una diapositiva. Edición pendiente. | [Evidencia y límites](pilot/QA.md#corrida-de-graciela-en-macos) |
+| macOS Ventura 13.7.8, Intel | Pandoc 2.12 con vista MathML en Chrome 158 | Pandoc 2.12 a OMML. Aprobación visual del usuario y edición de una ecuación en Word 16.56. | Word 16.56 desde DOCX. Dos páginas por perfil y destinos internos verificados. | MathML local en Chrome 158. Aprobación visual del usuario y fórmulas comprobadas al desplazarse a 375 px. | Pandoc 2.12 a OMML. Aprobación visual del usuario y edición de una ecuación en PowerPoint 16.56. | [Evidencia y límites](pilot/QA.md#corrida-de-graciela-en-macos) |
 | Linux | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
 
 Cada resultado aprobado incluye herramienta, versión, comando o ruta y evidencia de renderizado. «Pendiente» indica que aún falta la prueba de exportación y renderizado.
@@ -240,7 +240,7 @@ Este registro satisface el requisito de trazabilidad del Spec sin imponer un esq
 | Referencias de un nivel y carga solo cuando sean pertinentes | Aprobadas para el MVP |
 | Descubrimiento de Codex en el piloto | Alcance de repositorio mediante `.agents/skills/graciela/`. La Skill versionada se conserva en `graciela/`. |
 | Inventario y matriz de compatibilidad por herramienta, versión y SO | Inventario en T1.1. Evidencia de compatibilidad en el piloto y la ampliación. |
-| Motor exacto por formato y ruta OMML | Probado en Windows (T2.2–T3.1). La matriz §4.3 registra el avance y los límites de macOS. Linux sigue pendiente (T3.2). |
+| Motor exacto por formato y ruta OMML | Probado en Windows y macOS con las rutas y versiones de la matriz §4.3. Linux sigue pendiente (T3.2). |
 | Formato del contrato de intercambio con Sotero | Probado en Windows (T4.1–T4.2) sobre el promedio ponderado; esquema general pendiente |
 
 ## 9. Riesgos y mitigaciones

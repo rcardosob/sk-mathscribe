@@ -6,7 +6,7 @@
 | Producto | Mathematical Communication Engineering (MCE) |
 | Documentos base | `MCE_Product_Document_v0.1.md`, `MCE_Product_Spec_v0.2.md`, `MCE_Technical_Design_v0.2.md` |
 | Modo de trabajo | Directo (sin subagentes) |
-| Estado | MVP verificado en Windows. Uso independiente confirmado en macOS. La validación por formato en macOS y Linux se registra en T3.2. |
+| Estado | Graciela validada en Windows y macOS en las rutas del piloto. Linux sigue pendiente en T3.2. |
 | Regla canónica | Este documento es la única checklist viva de MCE. Las copias en worktrees u otras ramas no son fuente de verdad. |
 
 > **Terminología FME/Sotero.** Formal Mathematical Engineering (FME) es la disciplina de formalización y verificación matemática; **Sotero** es la Skill documentada que la aplica mediante Lean. La integración futura de MCE es con Sotero y los artefactos que produzca. Usa «FME» para la disciplina y «Sotero» para la Skill.
@@ -35,7 +35,7 @@
 
 **Fase 3 — Ampliación y portabilidad**
 - [x] T3.1 HTML autónomo con MathML nativo en Edge y PowerPoint con ecuaciones Office editables en Windows. [Evidencia y alcance](pilot/QA.md).
-- [ ] T3.2 Validación multiplataforma. El [registro del piloto](pilot/QA.md#corrida-de-graciela-en-macos) documenta la activación independiente y el avance por formato en macOS. Linux sigue pendiente.
+- [ ] T3.2 Validación multiplataforma. El [registro del piloto](pilot/QA.md#corrida-de-graciela-en-macos) documenta la activación independiente y la validación de Markdown, DOCX, PDF, HTML y PPTX en macOS. Linux sigue pendiente.
 
 **Fase 4 — Integración Sotero (FME) + MCE**
 - [x] T4.1 Contrato probado con el modelo aprobado del promedio ponderado, obligaciones O-01–O-03 y evidencia Lean. [Contrato y resultados](pilot/sotero-integration.md)
@@ -125,7 +125,7 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 - **Fase 0:** base documental verificada en `main` y trazabilidad conciliada con el historial local.
 - **Fase 1:** T1.1 verificada en `0a37726`. T1.2 completada con aprobación registrada en el Diseño Técnico v0.2.
 - **Fase 2:** T2.1 en `4699661`, T2.2 en `27785b0` y T2.3 en `46aa9d1`. T2.4 cierra el MVP de Windows con evidencia en `docs/pilot/QA.md`.
-- **Fase 3:** T3.1 verificada en Windows. T3.2 iniciada en macOS, con resultados y verificaciones pendientes por formato en el [registro de QA](pilot/QA.md#corrida-de-graciela-en-macos). Linux sigue pendiente.
+- **Fase 3:** T3.1 verificada en Windows. La validación macOS de T3.2 queda cerrada para las rutas probadas, con resultados y límites en el [registro de QA](pilot/QA.md#corrida-de-graciela-en-macos). Linux sigue pendiente.
 - **Fase 4:** T4.1 y T4.2 cerradas en Windows. La corrida macOS usa el registro de evidencia de esa integración.
 - **Publicación:** avances en commits locales de `main`.
 
