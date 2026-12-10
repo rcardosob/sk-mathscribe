@@ -176,7 +176,7 @@ Windows ofrece el entorno inicial para el piloto. Para Markdown, se declara el v
 | SO | Markdown | DOCX | PDF | HTML | PPTX | Notas |
 |---|---|---|---|---|---|---|
 | Windows | Pandoc 2.12, vista MathML en Edge 158.0.4370.61 | Pandoc 2.12 a OMML y Word 16.0.20625.20174 para la edición | Exportación desde DOCX con Word 16.0.20625.20174 | Pandoc 2.12 y MathML integrado en Edge 158, con HTTP y HTTPS bloqueados | Pandoc 2.12, OMML editable en PowerPoint 16.0.20625.20174 | [Evidencia del piloto](pilot/QA.md) |
-| macOS Ventura 13.7.8, Intel | Vista local MathML en Chrome 158 | Pandoc 2.12 a OMML. Revisión visual y edición pendientes. | Pendiente de exportación y revisión. | MathML local en Chrome 158 a 1100 px. Captura a 375 px en revisión. | Pandoc 2.12 a OMML. PowerPoint 16.56 reveló recorte en la última diapositiva. Edición pendiente. | [Evidencia y límites](pilot/QA.md#corrida-de-graciela-en-macos) |
+| macOS Ventura 13.7.8, Intel | Vista local MathML en Chrome 158 | Pandoc 2.12 a OMML. Aprobación visual del usuario. Edición pendiente. | Pendiente de exportación desde DOCX y revisión. | MathML local en Chrome 158. Aprobación visual del usuario. Captura a 375 px en revisión. | Pandoc 2.12 a OMML. Aprobación visual del usuario tras separar la evidencia en una diapositiva. Edición pendiente. | [Evidencia y límites](pilot/QA.md#corrida-de-graciela-en-macos) |
 | Linux | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
 
 Cada resultado aprobado incluye herramienta, versión, comando o ruta y evidencia de renderizado. «Pendiente» indica que aún falta la prueba de exportación y renderizado.
