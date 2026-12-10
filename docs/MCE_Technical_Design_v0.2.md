@@ -7,7 +7,7 @@
 | Documento base | `MCE_Product_Spec_v0.2.md`; origen conceptual en `MCE_Product_Document_v0.1.md` §10 |
 | Estado | Diseño aprobado para el MVP en T1.2 (2026-12-09) |
 | Plataformas | Windows, macOS y Linux |
-| Relación con Sotero (FME) | Independiente; interoperabilidad futura (§9 del Spec) |
+| Relación con Sotero (FME) | Independiente; interoperabilidad probada en piloto Windows (T4.1–T4.2) y pendiente multiplataforma (T3.2) |
 
 > **Terminología FME/Sotero.** FME (Formal Mathematical Engineering) es la disciplina. Sotero es la Agent Skill documentada que la aplica mediante Lean. En este diseño, «FME» identifica la disciplina y «Sotero» la Skill; la interoperabilidad futura de MCE es con Sotero y sus artefactos. No se debe referir a FME como si fuera otra Skill.
 
@@ -215,7 +215,7 @@ La inspección semántica se adapta a la representación disponible:
 
 Tres aserciones que nunca se sustituyen entre sí: inspección visual ≠ demostración; ejecución sin errores ≠ renderizado correcto; fuente correcta ≠ exportación fiel. La checklist de cierre (`assets/quality-checklist.md`) registra cada una por separado.
 
-## 7. Modelo de datos mínimo (sin integración con Sotero aún)
+## 7. Modelo de datos mínimo (con integración Sotero probada en Windows)
 
 Cada entrega produce un registro de trazabilidad con estas claves:
 
@@ -229,7 +229,7 @@ Cada entrega produce un registro de trazabilidad con estas claves:
 | `export_decisions` | Fallbacks elegidos y excepciones raster |
 | `verification_status` | `complete` / `partial` / `degraded` + qué quedó pendiente |
 
-Este registro satisface el requisito de trazabilidad del Spec sin imponer un esquema de intercambio con Sotero en la v1.
+Este registro satisface el requisito de trazabilidad del Spec sin imponer un esquema de intercambio con Sotero en la v1. El contrato Graciela–Sotero quedó probado en el piloto de Windows sobre el promedio ponderado (obligaciones O-01–O-03, evidencia Lean) y se carga mediante `references/sotero-integration.md`; un esquema general de intercambio sigue pendiente fuera de ese caso.
 
 ## 8. Decisiones técnicas y pruebas pendientes
 
@@ -240,8 +240,8 @@ Este registro satisface el requisito de trazabilidad del Spec sin imponer un esq
 | Referencias de un nivel y carga solo cuando sean pertinentes | Aprobadas para el MVP |
 | Descubrimiento de Codex en el piloto | Alcance de repositorio mediante `.agents/skills/graciela/`. La Skill versionada se conserva en `graciela/`. |
 | Inventario y matriz de compatibilidad por herramienta, versión y SO | Inventario en T1.1. Evidencia de compatibilidad en el piloto y la ampliación. |
-| Motor exacto por formato y ruta OMML | **Pendiente de piloto** (R6) |
-| Formato del contrato de intercambio con Sotero | **Pendiente** hasta estabilizar la Skill |
+| Motor exacto por formato y ruta OMML | Probado en piloto Windows (T2.2–T3.1): Pandoc 2.12 a OMML (DOCX/PPTX), Word 16.0.20625.20174 a PDF, Edge 158 MathML (HTML/Markdown). Pendiente macOS/Linux (T3.2) |
+| Formato del contrato de intercambio con Sotero | Probado en Windows (T4.1–T4.2) sobre el promedio ponderado; esquema general pendiente |
 
 ## 9. Riesgos y mitigaciones
 

@@ -1,13 +1,13 @@
 # Mathematical Communication Engineering (MCE)
-## Product Spec — refinado · v0.2 (draft de trabajo)
+## Product Spec — refinado · v0.2 (aprobado para MVP)
 
 | Campo | Definición |
 |---|---|
 | Producto | Mathematical Communication Engineering (MCE) |
 | Tipo | Agent Skill reutilizable para Codex CLI |
 | Documento base | `MCE_Product_Document_v0.1.md` en esta carpeta |
-| Estado de este documento | Draft de refinado para aprobación; no sustituye a la v0.1 aprobada |
-| Alcance de esta versión | Aclarar lo que la v0.1 deja ambiguo para que el Diseño Técnico pueda resolverlo sin adivinar |
+| Estado de este documento | Aprobado para el MVP en T1.2 (2026-12-09). Implementado en Windows; pendiente solo T3.2 multiplataforma (macOS/Linux) |
+| Alcance de esta versión | Aclara lo que la v0.1 deja ambiguo para que el Diseño Técnico pueda resolverlo sin adivinar. Tras la aprobación, describe el producto implementado y validado en Windows |
 | Ecosistema | Mithril Mountain |
 | Plataformas objetivo | Windows, macOS y Linux |
 | Relación con Sotero (FME) | Independiente, complementaria e interoperable |
@@ -16,7 +16,7 @@
 
 > **Nombre formal y nickname.** MCE (Mathematical Communication Engineering) es el nombre formal del proyecto. **Graciela** es el nickname invocable de su Agent Skill (`name: graciela`). «Busca la skill Graciela» y «usa a Graciela» son invocaciones explícitas; las solicitudes de redacción, adaptación, composición, exportación y revisión matemática también deben activar la Skill aunque no nombren a Graciela.
 
-> **Regla de lectura.** Si hay contradicción entre este Spec y `MCE_Product_Document_v0.1.md`, manda la v0.1 hasta que la v0.2 se apruebe. La §12 vincula el alcance de este Spec con las secciones del documento base. La §8 distingue las decisiones aprobadas, propuestas y pendientes.
+> **Regla de lectura.** Si hay contradicción entre este Spec y `MCE_Product_Document_v0.1.md`, manda la v0.1 salvo en lo aprobado y desarrollado por este Spec y el Diseño Técnico v0.2, que lo precisan para el MVP. La §12 vincula el alcance de este Spec con las secciones del documento base. La §8 distingue las decisiones aprobadas, propuestas y pendientes, con su estado tras la implementación.
 
 ---
 
@@ -139,18 +139,20 @@ Estados operativos:
 - Priorizar herramientas existentes y mínima complejidad.
 - Desarrollar MCE en una conversación y proyecto futuros (no dentro de Sotero).
 
-### 8.2 Propuestas, por aprobar en Diseño Técnico
+### 8.2 Propuestas, aprobadas en Diseño Técnico (T1.2, 2026-12-09)
 
 - Preflight y portabilidad multiplataforma inspirados en el trabajo de Sotero (protocolo, no implementación).
 - Orden de implementación, estructura de archivos y composición del MVP (§13: MVP con Markdown, Word y PDF y los tres perfiles desde el comienzo).
 - Arquitectura candidata `SKILL.md + references/ + assets/` (§10 de la v0.1).
 
-### 8.3 Pendientes
+### 8.3 Pendientes entonces, resueltos en Windows tras el piloto
 
 - Motores, dependencias, versiones y licencias concretos.
 - Pruebas de compatibilidad reales por plataforma y formato.
 - Formato concreto del contrato de intercambio con Sotero (después de estabilizar la Skill).
 - Criterios de inspección semántica por formato (comparación estructurada donde exista representación estructurada; inspección visual + revisión humana donde no la haya).
+
+> **Actualización 2026-12-10:** los cuatro puntos quedaron resueltos y validados en Windows en el piloto (`docs/pilot/QA.md`) y la integración Graciela–Sotero (`docs/pilot/sotero-integration.md`). Pendiente único: repetir compatibilidad en macOS/Linux (T3.2).
 
 ## 9. Interoperabilidad con Sotero y FME (§11 de la v0.1)
 
