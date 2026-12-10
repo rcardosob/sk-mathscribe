@@ -8,7 +8,7 @@ Use the target viewer's math dialect. A source meant for Pandoc can use dollars 
 
 For an offline local preview, write HTML with embedded MathML from the same Markdown file. Render that view in a browser with MathML support and inspect formulas there. For GitHub, use its math syntax and verify the actual target in GitHub when accessible.
 
-Run in PowerShell or a macOS/Linux shell from the directory containing `source.md`.
+Run in PowerShell or a macOS shell from the directory containing `source.md`.
 
 ```text
 pandoc --from=markdown+tex_math_dollars --to=html5 --standalone --mathml --metadata title=Preview --output preview.html source.md

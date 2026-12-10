@@ -12,4 +12,4 @@ Record each capability as available, unavailable in the current environment, or 
 | HTML | Identify browser, offline requirements, math renderer and local resources. Open a sample with a representative macro in the target browser. |
 | PPTX | Identify PowerPoint version, slide size, template and equation editability requirements. Open a sample and edit a formula in a copy. |
 
-Use PowerShell tool discovery on Windows and shell-native discovery on macOS or Linux. Record versions from observed outputs or installed binary metadata. A tool on PATH can still fail to start. Classify a working converter with an unavailable target viewer as partial capability.
+Use PowerShell tool discovery on Windows and shell-native discovery on macOS. Record versions from observed outputs or installed binary metadata. A tool on PATH can still fail to start. Classify a working converter with an unavailable target viewer as partial capability.

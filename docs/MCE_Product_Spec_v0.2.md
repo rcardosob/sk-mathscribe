@@ -6,10 +6,10 @@
 | Producto | Mathematical Communication Engineering (MCE) |
 | Tipo | Agent Skill reutilizable para Codex CLI |
 | Documento base | `MCE_Product_Document_v0.1.md` en esta carpeta |
-| Estado de este documento | Aprobado para el MVP en T1.2 (2026-12-09). Graciela validada en Windows y macOS en las rutas del piloto. Linux sigue pendiente en T3.2. |
+| Estado de este documento | Aprobado para el MVP en T1.2 (2026-12-09). Graciela validada en Windows y macOS para las rutas documentadas.|
 | Alcance de esta versión | Aclara lo que la v0.1 deja ambiguo para que el Diseño Técnico pueda resolverlo sin adivinar. Tras la aprobación, describe el producto implementado y las rutas validadas en Windows y macOS |
 | Ecosistema | Mithril Mountain |
-| Plataformas objetivo | Windows, macOS y Linux |
+| Plataformas objetivo | Windows y macOS |
 | Relación con Sotero (FME) | Independiente, complementaria e interoperable |
 
 > **Terminología FME/Sotero.** Formal Mathematical Engineering (FME) es la disciplina de formalización y verificación matemática. **Sotero** es la Agent Skill documentada que aplica FME mediante Lean. «FME» nombra la disciplina o el ámbito; «Sotero» nombra la Skill. MCE es independiente de Sotero y contempla interoperar con los modelos y evidencias que produzca.
@@ -125,7 +125,7 @@ Estados operativos:
 
 **Límite de autonomía.** El agente puede iterar composición → inspección → corrección. Debe consultar al humano cuando una modificación cambie el significado del modelo, elimine una condición material, altere una conclusión o requiera una decisión editorial fuera del alcance acordado.
 
-**Portabilidad.** Una sola Skill instalable o sincronizable por máquina, para Windows, macOS y Linux. Sin dependencia de una computadora concreta.
+**Portabilidad.** Una sola Skill instalable o sincronizable por máquina, para Windows y macOS. Sin dependencia de una computadora concreta.
 
 ## 8. Decisiones (§15 de la v0.1, clasificado)
 
@@ -141,7 +141,7 @@ Estados operativos:
 
 ### 8.2 Propuestas, aprobadas en Diseño Técnico (T1.2, 2026-12-09)
 
-- Preflight y portabilidad multiplataforma inspirados en el trabajo de Sotero (protocolo, no implementación).
+- Preflight y portabilidad entre los entornos objetivo, inspirados en el trabajo de Sotero (protocolo, no implementación).
 - Orden de implementación, estructura de archivos y composición del MVP (§13: MVP con Markdown, Word y PDF y los tres perfiles desde el comienzo).
 - Arquitectura candidata `SKILL.md + references/ + assets/` (§10 de la v0.1).
 
@@ -152,7 +152,7 @@ Estados operativos:
 - Formato concreto del contrato de intercambio con Sotero (después de estabilizar la Skill).
 - Criterios de inspección semántica por formato (comparación estructurada donde exista representación estructurada; inspección visual + revisión humana donde no la haya).
 
-> **Actualización 2026-12-10.** El piloto valida las rutas de Windows y documenta la integración Graciela–Sotero. La [corrida de macOS](pilot/QA.md#corrida-de-graciela-en-macos) confirma la activación independiente y registra la evidencia y los límites por formato. Linux sigue pendiente en T3.2.
+> **Actualización 2026-12-10.** El piloto valida las rutas de Windows y documenta la integración Graciela–Sotero. La [corrida de macOS](pilot/QA.md#corrida-de-graciela-en-macos) confirma la activación independiente y registra la evidencia y los límites por formato.
 
 ## 9. Interoperabilidad con Sotero y FME (§11 de la v0.1)
 

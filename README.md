@@ -24,7 +24,7 @@ La definición principal está en [`graciela/SKILL.md`](graciela/SKILL.md). Las 
 
 ## Validación
 
-El piloto documenta resultados en Windows y macOS para las rutas y versiones especificadas. La validación en Linux sigue pendiente; no se debe interpretar la evidencia de macOS como certificación de todas las versiones o distribuciones Linux. Consulta el [registro de QA](docs/pilot/QA.md) y el [plan de implementación](docs/MCE_Implementation_Plan_v0.1.md).
+El alcance validado del piloto comprende Windows y macOS para las rutas y versiones especificadas. Consulta el [registro de QA](docs/pilot/QA.md) y el [plan de implementación](docs/MCE_Implementation_Plan_v0.1.md).
 
 ## Estructura del repositorio
 

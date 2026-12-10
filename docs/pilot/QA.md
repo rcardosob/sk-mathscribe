@@ -91,4 +91,4 @@ Para reproducir la exportación PDF automatizada en Word, abrir una copia de cad
 
 Los cambios de ecuaciones se hicieron en copias descartables. Word guardó el signo menos de la fracción con un guion y PowerPoint codificó las letras matemáticas con caracteres Unicode en cursiva. Al normalizar esas diferencias tipográficas, se conservaron las otras 18 fórmulas por archivo. Los originales mantienen los valores del piloto.
 
-En las exportaciones finales cotejé los puntajes, las referencias internas y el estado de O-01, O-02 y O-03 con las fuentes. La validación de Graciela en macOS queda cerrada para las rutas, los formatos y las versiones probadas. Linux sigue pendiente.
+En las exportaciones finales cotejé los puntajes, las referencias internas y el estado de O-01, O-02 y O-03 con las fuentes. La validación de Graciela en macOS queda cerrada para las rutas, formatos y versiones probadas.

@@ -6,7 +6,7 @@
 | Producto | Mathematical Communication Engineering (MCE) |
 | Documento base | `MCE_Product_Spec_v0.2.md`; origen conceptual en `MCE_Product_Document_v0.1.md` §10 |
 | Estado | Diseño aprobado para el MVP en T1.2 (2026-12-09) |
-| Plataformas | Windows, macOS y Linux |
+| Plataformas | Windows y macOS |
 | Relación con Sotero (FME) | Uso independiente. La interoperabilidad se probó en Windows (T4.1–T4.2). La corrida macOS reutilizó la evidencia publicada. |
 
 > **Terminología FME/Sotero.** FME (Formal Mathematical Engineering) es la disciplina. Sotero es la Agent Skill documentada que la aplica mediante Lean. En este diseño, «FME» identifica la disciplina y «Sotero» la Skill; la interoperabilidad futura de MCE es con Sotero y sus artefactos. No se debe referir a FME como si fuera otra Skill.
@@ -164,10 +164,9 @@ T1.1 registra por SO las herramientas disponibles, sus versiones y cualquier lí
 | Entorno | Codex y conversión | Visores y editores | Límite observado |
 |---|---|---|---|
 | Windows 26H2, compilación 26300, x64, PowerShell 7.6.11 | Codex CLI 0.174.0. Pandoc 2.12 anuncia los escritores `gfm`, `docx` y `latex`. | Word y PowerPoint 16.0.20625.20174, Edge 158.0.4370.61 y Chrome 158.0.8127.108. Versiones leídas de los ejecutables. | Los motores LuaLaTeX y XeLaTeX no aparecieron en `PATH` ni en las rutas habituales consultadas. LibreOffice tampoco apareció en las ubicaciones revisadas. |
-| Ubuntu 24.04.4 LTS, x86_64, WSL 2 | El comando `codex` apunta a la instalación de Windows y falla porque falta `@openai/codex-linux-x64`. Pandoc y los motores de PDF consultados no aparecieron en `PATH`. | LibreOffice, Firefox, Chromium y `pdfinfo` no aparecieron en `PATH`. | WSL permitió el inventario de Ubuntu. La ejecución de la Skill y la exportación en Linux quedan pendientes. |
 | macOS | Sin acceso durante T1.1. | Sin acceso durante T1.1. | La validación parcial posterior de T3.2 observó macOS Ventura 13.7.8 (22H730), Intel x86_64 y zsh. Se usaron Codex CLI 0.175.0, Pandoc 2.12, Chrome 158.0.8127.108, Word 16.56 y PowerPoint 16.56. |
 
-El inventario se obtuvo con `Get-Command`, las versiones de archivo de los ejecutables de Windows, `codex --version`, `pandoc --version` y `pandoc --list-output-formats`. En WSL se consultaron `/etc/os-release`, `uname`, `command -v` y `codex --version`. «No detectado» describe el alcance de estas consultas.
+El inventario se obtuvo con `Get-Command`, las versiones de archivo de los ejecutables, `codex --version`, `pandoc --version` y `pandoc --list-output-formats`. «No detectado» describe el alcance de estas consultas.
 
 Windows ofrece el entorno inicial para el piloto. Para Markdown, se declara el visor antes de componer. Para DOCX, Pandoc es candidato a producir ecuaciones OMML y Word permite comprobar su editabilidad. Para PDF, el piloto puede evaluar la exportación desde un DOCX en Word si el motor LaTeX sigue sin estar disponible. Esa ruta requiere comprobar que el PDF deriva de la fuente editable y pasa la revisión visual. [Guía de matemáticas en GitHub](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions) y [manual de Pandoc](https://pandoc.org/MANUAL.html#extension-tex_math_dollars).
 
@@ -177,7 +176,6 @@ Windows ofrece el entorno inicial para el piloto. Para Markdown, se declara el v
 |---|---|---|---|---|---|---|
 | Windows | Pandoc 2.12, vista MathML en Edge 158.0.4370.61 | Pandoc 2.12 a OMML y Word 16.0.20625.20174 para la edición | Exportación desde DOCX con Word 16.0.20625.20174 | Pandoc 2.12 y MathML integrado en Edge 158, con HTTP y HTTPS bloqueados | Pandoc 2.12, OMML editable en PowerPoint 16.0.20625.20174 | [Evidencia del piloto](pilot/QA.md) |
 | macOS Ventura 13.7.8, Intel | Pandoc 2.12 con vista MathML en Chrome 158 | Pandoc 2.12 a OMML. Aprobación visual del usuario y edición de una ecuación en Word 16.56. | Word 16.56 desde DOCX. Dos páginas por perfil y destinos internos verificados. | MathML local en Chrome 158. Aprobación visual del usuario y fórmulas comprobadas al desplazarse a 375 px. | Pandoc 2.12 a OMML. Aprobación visual del usuario y edición de una ecuación en PowerPoint 16.56. | [Evidencia y límites](pilot/QA.md#corrida-de-graciela-en-macos) |
-| Linux | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
 
 Cada resultado aprobado incluye herramienta, versión, comando o ruta y evidencia de renderizado. «Pendiente» indica que aún falta la prueba de exportación y renderizado.
 
@@ -240,7 +238,7 @@ Este registro satisface el requisito de trazabilidad del Spec sin imponer un esq
 | Referencias de un nivel y carga solo cuando sean pertinentes | Aprobadas para el MVP |
 | Descubrimiento de Codex en el piloto | Alcance de repositorio mediante `.agents/skills/graciela/`. La Skill versionada se conserva en `graciela/`. |
 | Inventario y matriz de compatibilidad por herramienta, versión y SO | Inventario en T1.1. Evidencia de compatibilidad en el piloto y la ampliación. |
-| Motor exacto por formato y ruta OMML | Probado en Windows y macOS con las rutas y versiones de la matriz §4.3. Linux sigue pendiente (T3.2). |
+| Motor exacto por formato y ruta OMML | Probado en Windows y macOS con las rutas y versiones de la matriz §4.3. |
 | Formato del contrato de intercambio con Sotero | Probado en Windows (T4.1–T4.2) sobre el promedio ponderado; esquema general pendiente |
 
 ## 9. Riesgos y mitigaciones
@@ -259,7 +257,7 @@ La aprobación del usuario del 2026-12-09 cubre la estructura, el frontmatter y 
 
 1. La estructura coincide con el estándar vigente de Codex Skills sin campos inventados.
 2. Cada archivo tiene responsabilidad única y condición de lectura explícita.
-3. El diseño del preflight contempla Windows, macOS y Linux. El inventario identifica los entornos accesibles y la ejecución se verifica en las fases de piloto y ampliación según su alcance.
+3. El diseño del preflight contempla Windows y macOS. El inventario identifica los entornos accesibles y la ejecución se verifica en las fases de piloto y ampliación según su alcance.
 4. La matriz §4.3 existe y distingue “no probado” de “no disponible”.
 5. La ruta MVP (Markdown, Word, PDF + tres perfiles) es verificable con la checklist §6.
 6. El piloto comprueba la invocación explícita con `$graciela` en Codex CLI, la mención en lenguaje natural («usa a Graciela») y la selección implícita por una petición editorial compatible. Una petición dedicada a formalizar o demostrar en Lean sirve como caso de control.
