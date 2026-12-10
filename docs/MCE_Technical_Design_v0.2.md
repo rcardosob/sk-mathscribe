@@ -7,7 +7,7 @@
 | Documento base | `MCE_Product_Spec_v0.2.md`; origen conceptual en `MCE_Product_Document_v0.1.md` §10 |
 | Estado | Diseño aprobado para el MVP en T1.2 (2026-12-09) |
 | Plataformas | Windows, macOS y Linux |
-| Relación con Sotero (FME) | Independiente; interoperabilidad probada en piloto Windows (T4.1–T4.2) y pendiente multiplataforma (T3.2) |
+| Relación con Sotero (FME) | Uso independiente. La interoperabilidad se probó en Windows (T4.1–T4.2). La corrida macOS reutilizó la evidencia publicada. |
 
 > **Terminología FME/Sotero.** FME (Formal Mathematical Engineering) es la disciplina. Sotero es la Agent Skill documentada que la aplica mediante Lean. En este diseño, «FME» identifica la disciplina y «Sotero» la Skill; la interoperabilidad futura de MCE es con Sotero y sus artefactos. No se debe referir a FME como si fuera otra Skill.
 
@@ -165,7 +165,7 @@ T1.1 registra por SO las herramientas disponibles, sus versiones y cualquier lí
 |---|---|---|---|
 | Windows 26H2, compilación 26300, x64, PowerShell 7.6.11 | Codex CLI 0.174.0. Pandoc 2.12 anuncia los escritores `gfm`, `docx` y `latex`. | Word y PowerPoint 16.0.20625.20174, Edge 158.0.4370.61 y Chrome 158.0.8127.108. Versiones leídas de los ejecutables. | Los motores LuaLaTeX y XeLaTeX no aparecieron en `PATH` ni en las rutas habituales consultadas. LibreOffice tampoco apareció en las ubicaciones revisadas. |
 | Ubuntu 24.04.4 LTS, x86_64, WSL 2 | El comando `codex` apunta a la instalación de Windows y falla porque falta `@openai/codex-linux-x64`. Pandoc y los motores de PDF consultados no aparecieron en `PATH`. | LibreOffice, Firefox, Chromium y `pdfinfo` no aparecieron en `PATH`. | WSL permitió el inventario de Ubuntu. La ejecución de la Skill y la exportación en Linux quedan pendientes. |
-| macOS | Sin versiones observadas. | Sin versiones observadas. | El entorno de trabajo es Windows y no hay un entorno macOS accesible para el inventario. |
+| macOS | Sin acceso durante T1.1. | Sin acceso durante T1.1. | La corrida posterior de T3.2 observó macOS Ventura 13.7.8 (22H730), Intel x86_64 y zsh. Se usaron Codex CLI 0.175.0, Pandoc 2.12, Chrome 158.0.8127.108, Word 16.56 y PowerPoint 16.56. |
 
 El inventario se obtuvo con `Get-Command`, las versiones de archivo de los ejecutables de Windows, `codex --version`, `pandoc --version` y `pandoc --list-output-formats`. En WSL se consultaron `/etc/os-release`, `uname`, `command -v` y `codex --version`. «No detectado» describe el alcance de estas consultas.
 
@@ -176,7 +176,7 @@ Windows ofrece el entorno inicial para el piloto. Para Markdown, se declara el v
 | SO | Markdown | DOCX | PDF | HTML | PPTX | Notas |
 |---|---|---|---|---|---|---|
 | Windows | Pandoc 2.12, vista MathML en Edge 158.0.4370.61 | Pandoc 2.12 a OMML y Word 16.0.20625.20174 para la edición | Exportación desde DOCX con Word 16.0.20625.20174 | Pandoc 2.12 y MathML integrado en Edge 158, con HTTP y HTTPS bloqueados | Pandoc 2.12, OMML editable en PowerPoint 16.0.20625.20174 | [Evidencia del piloto](pilot/QA.md) |
-| macOS | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
+| macOS Ventura 13.7.8, Intel | Vista local MathML en Chrome 158 | Pandoc 2.12 a OMML. Revisión visual y edición pendientes. | Pendiente de exportación y revisión. | MathML local en Chrome 158 a 1100 px. Captura a 375 px en revisión. | Pandoc 2.12 a OMML. PowerPoint 16.56 reveló recorte en la última diapositiva. Edición pendiente. | [Evidencia y límites](pilot/QA.md#corrida-de-graciela-en-macos) |
 | Linux | pendiente | pendiente | pendiente | pendiente (ampliación) | pendiente (ampliación) | |
 
 Cada resultado aprobado incluye herramienta, versión, comando o ruta y evidencia de renderizado. «Pendiente» indica que aún falta la prueba de exportación y renderizado.
@@ -240,7 +240,7 @@ Este registro satisface el requisito de trazabilidad del Spec sin imponer un esq
 | Referencias de un nivel y carga solo cuando sean pertinentes | Aprobadas para el MVP |
 | Descubrimiento de Codex en el piloto | Alcance de repositorio mediante `.agents/skills/graciela/`. La Skill versionada se conserva en `graciela/`. |
 | Inventario y matriz de compatibilidad por herramienta, versión y SO | Inventario en T1.1. Evidencia de compatibilidad en el piloto y la ampliación. |
-| Motor exacto por formato y ruta OMML | Probado en piloto Windows (T2.2–T3.1): Pandoc 2.12 a OMML (DOCX/PPTX), Word 16.0.20625.20174 a PDF, Edge 158 MathML (HTML/Markdown). Pendiente macOS/Linux (T3.2) |
+| Motor exacto por formato y ruta OMML | Probado en Windows (T2.2–T3.1). La matriz §4.3 registra el avance y los límites de macOS. Linux sigue pendiente (T3.2). |
 | Formato del contrato de intercambio con Sotero | Probado en Windows (T4.1–T4.2) sobre el promedio ponderado; esquema general pendiente |
 
 ## 9. Riesgos y mitigaciones

@@ -42,16 +42,16 @@ Codex CLI 0.174.0 descubrió `graciela` mediante `skills/list` en un repositorio
 
 ## Huellas de las fuentes
 
-SHA-256 del texto en UTF-8 con saltos LF. Cada fila identifica la fuente editable usada para generar los entregables del mismo perfil: en el MVP fueron DOCX y PDF; tras la ampliación y la corrida final con evidencia Sotero son DOCX, PDF, HTML y PPTX (12 exportaciones regeneradas desde estas mismas fuentes).
+SHA-256 del texto en UTF-8 con saltos LF. El piloto inicial generó DOCX y PDF. La corrida con evidencia de Sotero regeneró DOCX, PDF, HTML y PPTX a partir de las fuentes actualizadas.
 
-| Archivo | SHA-256 |
-|---|---|
-| `modelo.md` | `7cdcdae7af75c5b25d3904b196ffbb4398f50de3fd13191c4a84a19b180338eb` |
-| `scientific.md` | `3b89456dcf01a3b3b1583e5452c21f876d9a4266b144fd66d9affa840158dd97` |
-| `technical.md` | `689e98cdcac90f58fd3c298644a591ba8d9fd801e17a07f525cd2593c779eca9` |
-| `executive.md` | `97fb4225cafbd9f7d85713f5ad5b60fa1f71d94e189a5ba8e2050fdfe2b338f0` |
+| Archivo | Piloto inicial (`46aa9d1`) | Fuente con evidencia Sotero (`457ab5f`, usada también en macOS) |
+|---|---|---|
+| `modelo.md` | `7cdcdae7af75c5b25d3904b196ffbb4398f50de3fd13191c4a84a19b180338eb` | `cc02b897186a765b39a7deb5e62374088a65c55e431f9a21fe043e9208507ecd` |
+| `scientific.md` | `3b89456dcf01a3b3b1583e5452c21f876d9a4266b144fd66d9affa840158dd97` | `3756ba7d4376272ab759dcac3279405c06a72b98f7a2fddb128a3e54c8892b16` |
+| `technical.md` | `689e98cdcac90f58fd3c298644a591ba8d9fd801e17a07f525cd2593c779eca9` | `212294aa6fda2788c3aaab1f371fb173e21c909965338af249faf9f0adbd98f4` |
+| `executive.md` | `97fb4225cafbd9f7d85713f5ad5b60fa1f71d94e189a5ba8e2050fdfe2b338f0` | `c615258e53daddb9a0615ef805000aa3ae1c54a671c4aa5acd936df11a4e66ac` |
 
-El cierre cubre las rutas observadas en Windows. El renderizador de GitHub, los motores PDF de LaTeX y las exportaciones en macOS y Linux quedan pendientes de pruebas específicas.
+El renderizador de GitHub y los motores PDF de LaTeX requieren pruebas específicas.
 
 ## Corrida de publicación con evidencia Sotero
 
@@ -59,4 +59,32 @@ El 2026-12-10 regeneré los DOCX, PDF, HTML y PPTX de los perfiles científico, 
 
 Los HTML regenerados contienen 19 fórmulas MathML y el enlace al registro de evidencia, además de sus enlaces internos. La ejecución automatizada repetida en Edge se detuvo porque el validador esperaba solo enlaces internos. El usuario completó y aprobó la inspección visual de los nueve archivos HTML, PDF y PPTX regenerados. Con esa revisión, la presentación de la integración queda validada en los formatos probados.
 
-T4.1 y T4.2 quedan cerradas en Windows. La validación macOS/Linux sigue diferida según el plan.
+T4.1 y T4.2 quedan cerradas en Windows.
+
+## Corrida de Graciela en macOS
+
+Corrida del 2026-12-10 sobre el commit `4e6d0bb`, en macOS Ventura 13.7.8 (22H730), Intel x86_64 y zsh. Herramientas observadas: Codex CLI 0.175.0, Pandoc 2.12, Chrome 158.0.8127.108, Word 16.56 y PowerPoint 16.56. Los archivos de la corrida son copias temporales. La evidencia Lean se leyó del registro previo de Sotero.
+
+### Activación y fidelidad
+
+Copié solo el paquete Graciela a `.agents/skills/graciela/` de un repositorio temporal y añadí las fuentes Markdown y el registro de evidencia como material de entrada. En `codex app-server`, `skills/list` devolvió la ruta de Graciela y no listó a Sotero. Las tres sesiones de `codex exec --ephemeral --sandbox read-only --json` leyeron `SKILL.md` con código cero y entregaron contenido matemático en Markdown.
+
+| Solicitud | Resultado |
+|---|---|
+| `$graciela` para un informe de comité | Conservó los pesos, los supuestos, el origen sintético y los puntajes exactos. Atribuyó la prueba al registro de Sotero. |
+| «Usa a Graciela» para un informe ejecutivo | Presentó primero 0.76 y 0.72 y explicó la dependencia respecto de los pesos. |
+| Informe técnico para Word con ecuaciones editables | Seleccionó Graciela por la tarea. Entregó fórmulas LaTeX, supuestos y las obligaciones O-01, O-02 y O-03. |
+
+### Exportaciones y alcance
+
+Para repetir la corrida, usar las [recetas de Graciela](../../graciela/references/format-workflows.md) con las tres fuentes identificadas por su huella. Generar una vista previa MathML y un HTML con la plantilla por perfil. Para PPTX, aplicar la división introductoria descrita en la prueba de Windows. Mantener el registro de Sotero junto a los documentos que lo enlazan.
+
+| Formato | Resultado en macOS |
+|---|---|
+| Markdown | Vista local con Pandoc y Chrome. Las 19 anotaciones TeX por perfil coinciden con la fuente al normalizar espacios. Se revisó la captura de cada perfil a 1100 px. |
+| HTML | 19 fórmulas MathML, cinco en bloque, y 6, 5 y 3 enlaces internos válidos por perfil. Chrome sin interfaz abrió los archivos locales con HTTP y HTTPS bloqueados. Expuso una región principal, siete encabezados y 19 fórmulas por informe. El DOM no mostró desbordamiento a 1100 ni 375 px, ni con zoom CSS de 200 % a 1100 px. En las capturas a 375 px faltó el dibujo de la matriz y de la fracción en dos perfiles. Queda pendiente distinguir si ocurre al navegar o solo al capturar la página completa. |
+| DOCX | Word abrió el científico. Los tres DOCX tienen 19 ecuaciones OMML, cinco en bloque, y 6, 5 y 3 enlaces internos válidos. La automatización de Word agotó el tiempo durante la prueba de edición. Quedan pendientes la revisión visual y la edición con guardado. |
+| PDF | La ejecución con LuaLaTeX falló porque el ejecutable no estaba disponible. La exportación automatizada desde Word no dejó un PDF verificable en la carpeta de salida. |
+| PPTX | Tres presentaciones de ocho diapositivas. Las 19 ecuaciones OMML de cada una coinciden con el DOCX del mismo perfil, incluidos los dos arreglos de dos filas. Los 6, 5 y 3 enlaces apuntan a diapositivas con ecuaciones en bloque. La revisión de las 24 diapositivas renderizadas por PowerPoint detectó que se recorta la última línea del enlace de evidencia. Para repetir el ajuste, convertir el rótulo en el encabezado de nivel dos «Evidencia del modelo» y dejar el párrafo debajo. Las tres copias así generadas tienen nueve diapositivas y conservan las 19 ecuaciones nativas y los enlaces internos. Quedan pendientes la revisión visual del ajuste y la prueba de edición con guardado. |
+
+En las exportaciones HTML, DOCX y PPTX cotejé los puntajes, las referencias internas y el estado de O-01, O-02 y O-03 con las fuentes. La corrida confirma el uso editorial independiente de Graciela y registra las rutas de exportación por separado. Linux sigue pendiente.

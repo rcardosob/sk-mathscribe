@@ -6,7 +6,7 @@
 | Producto | Mathematical Communication Engineering (MCE) |
 | Tipo | Agent Skill reutilizable para Codex CLI |
 | Documento base | `MCE_Product_Document_v0.1.md` en esta carpeta |
-| Estado de este documento | Aprobado para el MVP en T1.2 (2026-12-09). Implementado en Windows; pendiente solo T3.2 multiplataforma (macOS/Linux) |
+| Estado de este documento | Aprobado para el MVP en T1.2 (2026-12-09). Validación en Windows y corrida independiente en macOS. T3.2 sigue en curso. |
 | Alcance de esta versión | Aclara lo que la v0.1 deja ambiguo para que el Diseño Técnico pueda resolverlo sin adivinar. Tras la aprobación, describe el producto implementado y validado en Windows |
 | Ecosistema | Mithril Mountain |
 | Plataformas objetivo | Windows, macOS y Linux |
@@ -152,7 +152,7 @@ Estados operativos:
 - Formato concreto del contrato de intercambio con Sotero (después de estabilizar la Skill).
 - Criterios de inspección semántica por formato (comparación estructurada donde exista representación estructurada; inspección visual + revisión humana donde no la haya).
 
-> **Actualización 2026-12-10:** los cuatro puntos quedaron resueltos y validados en Windows en el piloto (`docs/pilot/QA.md`) y la integración Graciela–Sotero (`docs/pilot/sotero-integration.md`). Pendiente único: repetir compatibilidad en macOS/Linux (T3.2).
+> **Actualización 2026-12-10.** El piloto valida las rutas de Windows y documenta la integración Graciela–Sotero. La [corrida de macOS](pilot/QA.md#corrida-de-graciela-en-macos) confirma la activación independiente y registra la evidencia y los límites por formato. Linux sigue pendiente en T3.2.
 
 ## 9. Interoperabilidad con Sotero y FME (§11 de la v0.1)
 

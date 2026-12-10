@@ -6,7 +6,7 @@
 | Producto | Mathematical Communication Engineering (MCE) |
 | Documentos base | `MCE_Product_Document_v0.1.md`, `MCE_Product_Spec_v0.2.md`, `MCE_Technical_Design_v0.2.md` |
 | Modo de trabajo | Directo (sin subagentes) |
-| Estado | MVP verificado e integrado en `main`. HTML y PowerPoint validados en Windows. |
+| Estado | MVP verificado en Windows. Uso independiente confirmado en macOS. La validación por formato en macOS y Linux se registra en T3.2. |
 | Regla canónica | Este documento es la única checklist viva de MCE. Las copias en worktrees u otras ramas no son fuente de verdad. |
 
 > **Terminología FME/Sotero.** Formal Mathematical Engineering (FME) es la disciplina de formalización y verificación matemática; **Sotero** es la Skill documentada que la aplica mediante Lean. La integración futura de MCE es con Sotero y los artefactos que produzca. Usa «FME» para la disciplina y «Sotero» para la Skill.
@@ -24,7 +24,7 @@
 - [x] T0.4 Verificación cruzada de los cuatro documentos, conciliación con el historial local y registro del nombre Graciela en el commit que cierra la fase.
 
 **Fase 1 — Diseño técnico y aprobación**
-- [x] T1.1 Inventario de herramientas y versiones por SO verificado. Windows y Ubuntu en WSL 2 inspeccionados. Ausencia de acceso a macOS documentada en §4.3 del Diseño Técnico.
+- [x] T1.1 Inventario inicial de Windows y Ubuntu en WSL 2. El inventario observado en la corrida macOS se añadió a §4.3 del Diseño Técnico.
 - [x] T1.2 El usuario aprobó el diseño del MVP el 2026-12-09. Estructura, frontmatter y criterios registrados en el Diseño Técnico v0.2.
 
 **Fase 2 — MVP independiente**
@@ -35,7 +35,7 @@
 
 **Fase 3 — Ampliación y portabilidad**
 - [x] T3.1 HTML autónomo con MathML nativo en Edge y PowerPoint con ecuaciones Office editables en Windows. [Evidencia y alcance](pilot/QA.md).
-- [ ] T3.2 Validación multiplataforma diferida. La ejecución en Windows basta para avanzar con la integración Sotero. Retomar macOS y Linux tras T4.2, cuando haya hardware adecuado.
+- [ ] T3.2 Validación multiplataforma. El [registro del piloto](pilot/QA.md#corrida-de-graciela-en-macos) documenta la activación independiente y el avance por formato en macOS. Linux sigue pendiente.
 
 **Fase 4 — Integración Sotero (FME) + MCE**
 - [x] T4.1 Contrato probado con el modelo aprobado del promedio ponderado, obligaciones O-01–O-03 y evidencia Lean. [Contrato y resultados](pilot/sotero-integration.md)
@@ -45,7 +45,7 @@ Cada fase se cierra con: implementación → verificación enfocada y completa r
 
 ## 1. Orden de ejecución obligatorio
 
-1. **Fase 0 → Fase 1 → Fase 2 → T3.1 → Fase 4 → T3.2.** T3.2 queda diferida hasta disponer de hardware macOS adecuado.
+1. **Fase 0 → Fase 1 → Fase 2 → T3.1 → Fase 4 → T3.2.** La validación editorial de Graciela se puede ejecutar con la evidencia existente y las herramientas de publicación disponibles en cada sistema.
 2. La integración con Sotero (Fase 4) espera a que la Skill Sotero esté estabilizada (§13 de la v0.1).
 3. Sin aprobación del diseño técnico no se escribe `SKILL.md` definitivo: se trabaja con stubs marcados como `pendiente de aprobación`.
 
@@ -125,8 +125,8 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 - **Fase 0:** base documental verificada en `main` y trazabilidad conciliada con el historial local.
 - **Fase 1:** T1.1 verificada en `0a37726`. T1.2 completada con aprobación registrada en el Diseño Técnico v0.2.
 - **Fase 2:** T2.1 en `4699661`, T2.2 en `27785b0` y T2.3 en `46aa9d1`. T2.4 cierra el MVP de Windows con evidencia en `docs/pilot/QA.md`.
-- **Fase 3:** T3.1 verificada en Windows. T3.2 pendiente de validación de portabilidad.
-- **Fase 4:** T4.1 y T4.2 cerradas en Windows. Mac/Linux diferido en T3.2.
+- **Fase 3:** T3.1 verificada en Windows. T3.2 iniciada en macOS, con resultados y verificaciones pendientes por formato en el [registro de QA](pilot/QA.md#corrida-de-graciela-en-macos). Linux sigue pendiente.
+- **Fase 4:** T4.1 y T4.2 cerradas en Windows. La corrida macOS usa el registro de evidencia de esa integración.
 - **Publicación:** avances en commits locales de `main`.
 
 ---

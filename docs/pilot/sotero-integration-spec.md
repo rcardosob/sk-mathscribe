@@ -2,7 +2,7 @@
 
 ## Intención y alcance
 
-Usar el modelo sintético de promedio ponderado del piloto de Graciela para formalizar en Lean una propiedad general del puntaje y enlazar el resultado con la publicación matemática. La comprobación en Windows establecerá la primera evidencia. La validación de Graciela en macOS y Linux queda diferida hasta disponer de hardware capaz de ejecutar Sotero y se reanudará después de T4.2.
+Usar el modelo sintético de promedio ponderado del piloto de Graciela para formalizar en Lean una propiedad general del puntaje y enlazar el resultado con la publicación matemática. La primera comprobación se realizó en Windows. La validación editorial de Graciela en otros sistemas puede reutilizar el [registro de evidencia](sotero-integration.md).
 
 ## Modelo candidato para aprobación
 
