@@ -6,7 +6,7 @@
 | Producto | Mathematical Communication Engineering (MCE) |
 | Documentos base | `MCE_Product_Document_v0.1.md`, `MCE_Product_Spec_v0.2.md`, `MCE_Technical_Design_v0.2.md` |
 | Modo de trabajo | Directo (sin subagentes) |
-| Estado | Graciela validada en Windows y macOS para los formatos documentados. |
+| Estado | Proyecto cerrado el 2026-12-10. Graciela validada en Windows y macOS para los formatos documentados. Sin pendientes en el alcance del plan. |
 | Regla canónica | Este documento es la única checklist viva de MCE. Las copias en worktrees u otras ramas no son fuente de verdad. |
 
 > **Terminología FME/Sotero.** Formal Mathematical Engineering (FME) es la disciplina de formalización y verificación matemática; **Sotero** es la Skill documentada que la aplica mediante Lean. La integración futura de MCE es con Sotero y los artefactos que produzca. Usa «FME» para la disciplina y «Sotero» para la Skill.
@@ -94,8 +94,8 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 ### Fase 3 — Ampliación
 
 - [x] HTML y PPTX en Windows con sus gates propios (accesibilidad, recursos locales, editabilidad real en la versión objetivo).
-- [ ] Matriz de compatibilidad §4.3 llena (o con ausencias justificadas) en cada SO.
-- [ ] Limitaciones documentadas por plataforma.
+- [x] Matriz de compatibilidad §4.3 llena (o con ausencias justificadas) en cada SO.
+- [x] Limitaciones documentadas por plataforma.
 
 ### Fase 4 — Sotero (FME) + MCE
 
@@ -125,8 +125,9 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 - **Fase 0:** base documental verificada en `main` y trazabilidad conciliada con el historial local.
 - **Fase 1:** T1.1 verificada en `0a37726`. T1.2 completada con aprobación registrada en el Diseño Técnico v0.2.
 - **Fase 2:** T2.1 en `4699661`, T2.2 en `27785b0` y T2.3 en `46aa9d1`. T2.4 cierra el MVP de Windows con evidencia en `docs/pilot/QA.md`.
-- **Fase 3:** T3.1 verificada en Windows. T3.2 validada en Windows y macOS para las rutas probadas, con resultados y límites en el [registro de QA](pilot/QA.md#corrida-de-graciela-en-macos).
+- **Fase 3:** T3.1 verificada en Windows. T3.2 validada en Windows y macOS para las rutas probadas, con resultados y límites en el [registro de QA](pilot/QA.md#corrida-de-graciela-en-macos). Matriz §4.3 y limitaciones verificadas 2026-12-10.
 - **Fase 4:** T4.1 y T4.2 cerradas en Windows. La corrida macOS usa el registro de evidencia de esa integración.
+- **Cierre formal:** proyecto cerrado el 2026-12-10. Sin pendientes de validación en el alcance Windows/macOS. Límites externos conocidos: renderizador GitHub, motores PDF LaTeX y lector de pantalla (ver `docs/pilot/QA.md`).
 - **Publicación:** avances en commits locales de `main`.
 
 ---
