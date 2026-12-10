@@ -42,7 +42,7 @@ Codex CLI 0.174.0 descubrió `graciela` mediante `skills/list` en un repositorio
 
 ## Huellas de las fuentes
 
-SHA-256 del texto en UTF-8 con saltos LF. Cada fila identifica la fuente editable usada para los dos archivos exportados del mismo perfil en el MVP.
+SHA-256 del texto en UTF-8 con saltos LF. Cada fila identifica la fuente editable usada para generar los entregables del mismo perfil: en el MVP fueron DOCX y PDF; tras la ampliación y la corrida final con evidencia Sotero son DOCX, PDF, HTML y PPTX (12 exportaciones regeneradas desde estas mismas fuentes).
 
 | Archivo | SHA-256 |
 |---|---|

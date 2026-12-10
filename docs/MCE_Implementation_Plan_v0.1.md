@@ -99,9 +99,9 @@ Definición de éxito (v0.1 §13): un mismo modelo transformado en Markdown, DOC
 
 ### Fase 4 — Sotero (FME) + MCE
 
-- [ ] El contrato identifica modelo y versión, fórmulas/nomenclatura, supuestos/dominios, propiedades y obligaciones con estado, evidencia, limitaciones y restricciones editoriales.
-- [ ] La publicación conserva condiciones materiales y estado de obligaciones.
-- [ ] Ambas Skills siguen invocables de forma independiente.
+- [x] El contrato identifica modelo y versión, fórmulas/nomenclatura, supuestos/dominios, propiedades y obligaciones con estado, evidencia, limitaciones y restricciones editoriales.
+- [x] La publicación conserva condiciones materiales y estado de obligaciones.
+- [x] Ambas Skills siguen invocables de forma independiente.
 
 ## 4. Riesgos de ejecución del plan
 
