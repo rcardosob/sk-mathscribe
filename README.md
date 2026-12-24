@@ -20,7 +20,7 @@ Graciela coordina las herramientas disponibles en el entorno; no incluye convers
 2. Déjala en esta ruta del proyecto destino: `.agents/skills/graciela/`.
 3. Inicia o actualiza la sesión de Codex y pide una tarea matemática, escribe «usa a Graciela» o invócala como `$graciela`.
 
-La definición principal está en [`graciela/SKILL.md`](graciela/SKILL.md). Las exportaciones requieren que el entorno tenga las herramientas compatibles con el formato y visor elegidos. Las recetas describen alternativas; no todas las herramientas son necesarias para todos los formatos.
+La definición principal está en [`graciela/SKILL.md`](graciela/SKILL.md). Las exportaciones requieren que el entorno tenga las herramientas compatibles con el formato y visor elegidos. Para PDF compuesto con LaTeX, instala Tectonic siguiendo el [preflight](graciela/references/preflight.md) y usa la ruta Markdown → `.tex` → PDF de los [workflows](graciela/references/format-workflows.md). Tectonic descarga los paquetes LaTeX que falten en la primera compilación. Las recetas describen alternativas; no todas las herramientas son necesarias para todos los formatos.
 
 ## Validación
 

@@ -16,6 +16,18 @@ Los tres perfiles conservan íntegro el anexo matemático de la fuente. El cient
 - **Word.** Pandoc 2.12 usó el escritor DOCX. La inspección de `word/document.xml` confirmó las mismas estructuras OMML en los tres perfiles, incluidos dos arreglos de dos filas y dos columnas para la matriz y el bloque alineado. Probé el cambio entre vista lineal y profesional de una ecuación nativa por archivo en Word 16.0.20625.20174.
 - **PDF.** Word 16.0.20625.20174 usó `ExportAsFixedFormat` con salida PDF desde cada DOCX. Revisé las seis páginas renderizadas y comprobé los destinos internos y las cajas de texto. Cambria Math, Cambria y Calibri aparecen en los PDF. Los resultados de ambas filas se leen completos, con `0.76` y `0.72`.
 
+### Ruta adicional con Tectonic
+
+En Windows x64 generé una segunda serie de PDF directamente desde las fuentes Markdown. Pandoc 2.12 produjo los `.tex` y Tectonic 0.17.0 los compuso con XeTeX. El ejecutable local de Tectonic ocupa 51,538,432 bytes. La primera compilación descargó el bundle LaTeX y los paquetes necesarios; las tres posteriores reutilizaron la caché. Se usó margen de 0.75 pulgadas para mantener cada perfil en una página. Revisé visualmente las tres páginas y confirmé fórmulas, resultados `0.76` y `0.72`, acentos y ausencia de recortes.
+
+| Perfil | Fuente TeX | PDF LaTeX |
+|---|---|---|
+| Científico | [`scientific-tectonic.tex`](scientific-tectonic.tex) | [`scientific-tectonic.pdf`](scientific-tectonic.pdf), 1 página |
+| Técnico | [`technical-tectonic.tex`](technical-tectonic.tex) | [`technical-tectonic.pdf`](technical-tectonic.pdf), 1 página |
+| Ejecutivo | [`executive-tectonic.tex`](executive-tectonic.tex) | [`executive-tectonic.pdf`](executive-tectonic.pdf), 1 página |
+
+La consola mostró un aviso de Fontconfig sin configuración predeterminada en este entorno Windows; no impidió la compilación ni la inspección de los PDF. Esta prueba cubre la fuente y las fórmulas del piloto. Cada publicación nueva aún debe revisarse con su plantilla y sus requisitos tipográficos propios.
+
 ## Ampliación a HTML en Windows
 
 Pandoc 2.12 produjo los tres informes desde las mismas fuentes con la plantilla de Graciela y MathML integrado. En Edge 158 se abrió cada archivo desde disco con HTTP y HTTPS bloqueados. Cada informe conserva 19 fórmulas, cinco en bloque. Las 19 anotaciones TeX coincidieron con la fuente al normalizar los espacios. Los enlaces internos resolvieron sus destinos en los tres perfiles (6, 5 y 3 respectivamente).

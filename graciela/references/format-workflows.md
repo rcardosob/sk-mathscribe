@@ -28,7 +28,16 @@ Inspect `word/document.xml` inside the DOCX for Office Math elements in the name
 
 ## PDF
 
-Prefer an available LaTeX engine when it meets the template or publishing requirements. If the brief permits Word as the PDF renderer and the installed version supports PDF export, use Word to export the visually reviewed DOCX. Record the source file, the DOCX intermediate and renderer versions. Keep the Markdown source and DOCX. Inspect every PDF page for readable formulas, line breaks, glyphs, references and clipping.
+For a PDF composed with LaTeX, keep the Markdown file as the editable master and generate an intermediate `.tex` file with Pandoc. Tectonic is a lightweight LaTeX engine that downloads the support files needed by the document on first use. Install it separately and verify `tectonic --version` before exporting. From the directory containing `source.md`, run:
+
+```text
+pandoc --from=markdown+tex_math_dollars --standalone --to=latex --variable=geometry:margin=0.75in --output=source.tex source.md
+tectonic source.tex
+```
+
+This produces `source.pdf` beside the intermediate. The margin is a starting point for the Graciela pilot; adjust it to the supplied template and page design. Keep both `source.md` and `source.tex` with the PDF when reproducibility matters. If the document has custom macros, a template, citations, or images, include and test those inputs in the `.tex` build as well. Tectonic fetches package support files as needed, so its first build requires network access; later builds may use its local cache. Record the Tectonic and Pandoc versions and whether the build used the network. Inspect every PDF page for readable formulas, line breaks, glyphs, references and clipping.
+
+If no LaTeX engine is available, the brief permits Word as the PDF renderer, and the installed version supports PDF export, use Word to export the visually reviewed DOCX. Record the source file, the DOCX intermediate and renderer versions. Keep the Markdown source and DOCX.
 
 When the requested format has no usable route, deliver the available source or formats with the specific blocker and the checks still pending. For other formats, verify the target, tool and editability requirements before promising compatibility.
 
